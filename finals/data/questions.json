@@ -1,0 +1,4408 @@
+{
+  "title": "党史国情知识竞赛 · 决赛复习",
+  "publisher": "东南大学交通学院 · 第六届知识竞赛",
+  "checkedOn": "2026-12-02",
+  "overview": "按决赛环节练习，必答与抢答可切换整组模拟。点开“范围与赛制”查看现场计时与得分。",
+  "sourceNote": "题目按决赛备赛指引和流程注意事项编写。流程写常规抢答，备赛指引另给出8道线索题的类别。本站保留原线索练习并配混合题型模拟。正式赛如需加时，用一题抢答分胜负。红歌与影视预热原清单、正式使用的片段仍待核对。影视练习用文字辨识、公开片源和配套选择题训练。",
+  "rounds": [
+    {
+      "id": "required",
+      "label": "必答题",
+      "guide": "正式赛为13道选择题，每题10分，答错不扣分。读题后可讨论10秒，听到“请确认答案”锁定选项，再听“请亮牌”同时举牌。"
+    },
+    {
+      "id": "clue",
+      "label": "抢答／线索",
+      "guide": "流程列常规抢答8题，题型为选择与填空。听到“开始”才按抢答器，抢到后5秒内口述，答对加10分，答错失去本题抢答权。本站保留备赛指引列出的8道递进线索练习。"
+    },
+    {
+      "id": "contest",
+      "label": "对抗题",
+      "guide": "四个专题为长征人物、长征诗文、长征战役、长征会议，每组4道单选。抢到后10秒作答，答对本队加10分，答错对方加10分。双方完整答完4题各加10分。战役范围以萧华《长征组歌》歌词为限。"
+    },
+    {
+      "id": "song",
+      "label": "红歌题",
+      "guide": "正式赛6题。先启动抢答器，伴奏响起即可抢答，抢到后5秒内口述歌名，答对加10分。队员与后援团唱出屏幕给出的下一段，再加10分。本站解析附公开试听资料。"
+    },
+    {
+      "id": "film",
+      "label": "影视题",
+      "guide": "正式赛8个片段，先听约10秒原声，其后显示画面。队员抢到后5秒内说作品名，答对加10分。后援团再用5秒答该片段的选择题，答对加10分，作答期间禁用手机。本站收录电影和大陆播出的长征题材电视剧。"
+    },
+    {
+      "id": "extra",
+      "label": "专题加练",
+      "guide": "把指引点名的杰出女性、重要文章和经典诗词拆成回忆题，便于集中查漏补缺。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "marx",
+      "round": "required",
+      "title": "社会主义发展史",
+      "topic": "社会主义发展史",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "1",
+      "count": 4
+    },
+    {
+      "id": "congress",
+      "round": "required",
+      "title": "党代会与改革开放",
+      "topic": "党代会与改革开放",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "1",
+      "count": 21
+    },
+    {
+      "id": "current",
+      "round": "required",
+      "title": "2026年时事政治",
+      "topic": "2026年时事政治",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "1",
+      "count": 8
+    },
+    {
+      "id": "school",
+      "round": "required",
+      "title": "东南大学校情",
+      "topic": "东南大学校情",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "1",
+      "count": 4
+    },
+    {
+      "id": "college",
+      "round": "required",
+      "title": "学院活动关联考点",
+      "topic": "学院活动关联考点",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "1—2",
+      "count": 7
+    },
+    {
+      "id": "transport",
+      "round": "required",
+      "title": "交通行业与重大工程",
+      "topic": "交通行业与重大工程",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "2",
+      "count": 8
+    },
+    {
+      "id": "clues",
+      "round": "clue",
+      "title": "逐条揭示线索",
+      "topic": "逐条揭示线索",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "2—3",
+      "count": 8
+    },
+    {
+      "id": "people",
+      "round": "contest",
+      "title": "第1组 · 长征人物与文物",
+      "topic": "第1组 · 长征人物与文物",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "2",
+      "count": 4
+    },
+    {
+      "id": "meetings",
+      "round": "contest",
+      "title": "第2组 · 长征会议与会师",
+      "topic": "第2组 · 长征会议与会师",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "2",
+      "count": 4
+    },
+    {
+      "id": "battles",
+      "round": "contest",
+      "title": "第3组 · 长征战役与战斗",
+      "topic": "第3组 · 长征战役与战斗",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "2",
+      "count": 4
+    },
+    {
+      "id": "march-text",
+      "round": "contest",
+      "title": "第4组 · 长征诗文",
+      "topic": "第4组 · 长征诗文",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "2—3",
+      "count": 4
+    },
+    {
+      "id": "song-clips",
+      "round": "song",
+      "title": "红歌 · 曲名与作品",
+      "topic": "红歌 · 曲名与作品",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "3",
+      "count": 9
+    },
+    {
+      "id": "film-series",
+      "round": "film",
+      "title": "影视 · 近期大陆电视剧",
+      "topic": "影视 · 近期大陆电视剧",
+      "document": "《交通学院第六届党史国情知识竞赛决赛流程注意事项》",
+      "pages": "2",
+      "count": 3
+    },
+    {
+      "id": "film-clips",
+      "round": "film",
+      "title": "影视 · 作品辨识",
+      "topic": "影视 · 作品辨识",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "3—4",
+      "count": 8
+    },
+    {
+      "id": "women",
+      "round": "extra",
+      "title": "党史中的杰出女性",
+      "topic": "党史中的杰出女性",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "2",
+      "count": 20
+    },
+    {
+      "id": "articles",
+      "round": "extra",
+      "title": "重要文章 · 核心内容",
+      "topic": "重要文章 · 核心内容",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "3",
+      "count": 18
+    },
+    {
+      "id": "poems",
+      "round": "extra",
+      "title": "经典诗词 · 名句与篇名",
+      "topic": "经典诗词 · 名句与篇名",
+      "document": "《交通学院第六届党史国情知识竞赛决赛备赛指引》",
+      "pages": "3",
+      "count": 25
+    },
+    {
+      "id": "rush-choices",
+      "round": "clue",
+      "title": "抢答 · 单选补练",
+      "topic": "抢答 · 单选补练",
+      "document": "《交通学院第六届党史国情知识竞赛决赛流程注意事项》",
+      "pages": "1",
+      "count": 4
+    },
+    {
+      "id": "film-support",
+      "round": "film",
+      "title": "影视 · 后援团选择",
+      "topic": "影视 · 后援团选择",
+      "document": "《交通学院第六届党史国情知识竞赛决赛流程注意事项》",
+      "pages": "2",
+      "count": 11
+    }
+  ],
+  "questions": [
+    {
+      "id": "2026-finals-marx-1",
+      "source": "marx",
+      "number": 1,
+      "type": "single",
+      "prompt": "《共产党宣言》的起草与哪个组织直接相关？",
+      "options": [
+        "共产主义者同盟",
+        "第一国际",
+        "巴黎公社",
+        "第二国际"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "共产主义者同盟委托马克思和恩格斯起草《共产党宣言》，该书于1848年出版。",
+      "references": [
+        {
+          "title": "马克思、恩格斯 · 《共产党宣言》",
+          "url": "https://www.marxists.org/chinese/marx/01.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-marx-2",
+      "source": "marx",
+      "number": 2,
+      "type": "fill",
+      "prompt": "《共产党宣言》首次出版于哪一年？",
+      "fields": [
+        {
+          "label": "年份",
+          "accepted": [
+            "1848",
+            "1848年"
+          ]
+        }
+      ],
+      "analysis": "该书于1848年在伦敦首次出版，比巴黎公社早23年。",
+      "references": [
+        {
+          "title": "马克思、恩格斯 · 《共产党宣言》",
+          "url": "https://www.marxists.org/chinese/marx/01.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-marx-3",
+      "source": "marx",
+      "number": 3,
+      "type": "multiple",
+      "prompt": "以下哪些认识有助于辨析巴黎公社和马克思的相关著作？",
+      "options": [
+        "巴黎公社发生于1871年",
+        "《法兰西内战》总结了巴黎公社的经验",
+        "巴黎公社委托起草《共产党宣言》",
+        "《法兰西内战》的作者是马克思"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "analysis": "《共产党宣言》1848年已出版。马克思在1871年写成《法兰西内战》，分析巴黎公社的政治实践。",
+      "references": [
+        {
+          "title": "全国政协 · 《法兰西内战》与巴黎公社",
+          "url": "https://www.cppcc.gov.cn/llyj/202608/t20260820_906559.html"
+        },
+        {
+          "title": "马克思、恩格斯 · 《共产党宣言》",
+          "url": "https://www.marxists.org/chinese/marx/01.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-marx-4",
+      "source": "marx",
+      "number": 4,
+      "type": "single",
+      "prompt": "想通过一部原典理解马克思如何评价巴黎公社，最直接的读物是哪部？",
+      "options": [
+        "《共产党宣言》",
+        "《法兰西内战》",
+        "《哥达纲领批判》",
+        "《家庭、私有制和国家的起源》"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "《法兰西内战》是马克思为国际工人协会总委员会写的宣言，直接讨论巴黎公社。",
+      "references": [
+        {
+          "title": "全国政协 · 《法兰西内战》与巴黎公社",
+          "url": "https://www.cppcc.gov.cn/llyj/202608/t20260820_906559.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-1",
+      "source": "congress",
+      "number": 1,
+      "type": "single",
+      "prompt": "哪一次全国代表大会宣告中国共产党正式成立？",
+      "options": [
+        "中共一大",
+        "中共二大",
+        "中共三大",
+        "中共四大"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "1921年，中共一大在上海开幕，最后一次会议在浙江嘉兴南湖举行。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-2",
+      "source": "congress",
+      "number": 2,
+      "type": "single",
+      "prompt": "哪一次全国代表大会通过中国共产党第一部章程？",
+      "options": [
+        "中共一大",
+        "中共三大",
+        "中共四大",
+        "中共二大"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "中共一大通过首个纲领，中共二大通过第一部章程，并提出反帝反封建的民主革命纲领。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-3",
+      "source": "congress",
+      "number": 3,
+      "type": "single",
+      "prompt": "哪一次全国代表大会决定共产党员以个人身份加入中国国民党？",
+      "options": [
+        "中共二大",
+        "中共四大",
+        "中共三大",
+        "中共五大"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "1923年广州召开的中共三大作出这一决定，推动第一次国共合作。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-4",
+      "source": "congress",
+      "number": 4,
+      "type": "single",
+      "prompt": "哪一次全国代表大会明确提出无产阶级在民主革命中的领导权和工农联盟问题？",
+      "options": [
+        "中共二大",
+        "中共三大",
+        "中共四大",
+        "中共五大"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "中共四大于1925年在上海召开，讨论无产阶级领导权和工农联盟。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-5",
+      "source": "congress",
+      "number": 5,
+      "type": "single",
+      "prompt": "哪一次全国代表大会选举产生党的第一个中央纪律检查监督机构中央监察委员会？",
+      "options": [
+        "中共四大",
+        "中共五大",
+        "中共六大",
+        "中共七大"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "1927年，中共五大在武汉召开，选举产生中央监察委员会。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-6",
+      "source": "congress",
+      "number": 6,
+      "type": "single",
+      "prompt": "哪一次全国代表大会在莫斯科近郊举行？",
+      "options": [
+        "中共六大",
+        "中共三大",
+        "中共五大",
+        "中共七大"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "1928年的中共六大在苏联莫斯科近郊召开。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-7",
+      "source": "congress",
+      "number": 7,
+      "type": "single",
+      "prompt": "哪一次全国代表大会将毛泽东思想确立为党的指导思想并写入党章？",
+      "options": [
+        "中共六大",
+        "中共八大",
+        "中共十大",
+        "中共七大"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "1945年，中共七大在延安召开。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-8",
+      "source": "congress",
+      "number": 8,
+      "type": "single",
+      "prompt": "哪一次全国代表大会在社会主义改造接近完成的背景下分析国内主要矛盾？",
+      "options": [
+        "中共七大",
+        "中共九大",
+        "中共八大",
+        "中共十一大"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "1956年，中共八大在北京召开，分析社会主义改造取得决定性胜利后国内主要矛盾的变化。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-9",
+      "source": "congress",
+      "number": 9,
+      "type": "single",
+      "prompt": "哪一次全国代表大会由邓小平在开幕词中提出建设有中国特色的社会主义？",
+      "options": [
+        "中共十一大",
+        "中共十二大",
+        "中共十三大",
+        "中共十四大"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "1982年，中共十二大开幕词提出走自己的道路，建设有中国特色的社会主义。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-10",
+      "source": "congress",
+      "number": 10,
+      "type": "single",
+      "prompt": "哪一次全国代表大会系统阐述社会主义初级阶段理论，并提出党在这一阶段的基本路线？",
+      "options": [
+        "中共十三大",
+        "中共十二大",
+        "中共十四大",
+        "中共十五大"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "1987年，中共十三大系统阐述社会主义初级阶段理论。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-11",
+      "source": "congress",
+      "number": 11,
+      "type": "single",
+      "prompt": "哪一次全国代表大会明确中国经济体制改革的目标是建立社会主义市场经济体制？",
+      "options": [
+        "中共十四大",
+        "中共十三大",
+        "中共十五大",
+        "中共十六大"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "1992年中共十四大明确社会主义市场经济体制这一改革目标。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-12",
+      "source": "congress",
+      "number": 12,
+      "type": "single",
+      "prompt": "哪一次全国代表大会将邓小平理论确立为党的指导思想并写入党章？",
+      "options": [
+        "中共十二大",
+        "中共十四大",
+        "中共十六大",
+        "中共十五大"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "1997年，中共十五大确立邓小平理论的指导地位。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-13",
+      "source": "congress",
+      "number": 13,
+      "type": "single",
+      "prompt": "哪一次全国代表大会将“三个代表”重要思想确立为党的指导思想？",
+      "options": [
+        "中共十五大",
+        "中共十七大",
+        "中共十六大",
+        "中共十八大"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "2002年，中共十六大将“三个代表”重要思想同此前确立的指导思想一道写入党章。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-14",
+      "source": "congress",
+      "number": 14,
+      "type": "single",
+      "prompt": "哪一次全国代表大会把科学发展观确立为党的指导思想？",
+      "options": [
+        "中共十六大",
+        "中共十八大",
+        "中共十七大",
+        "中共十九大"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "中共十七大把科学发展观写入党章，中共十八大进一步将其确立为党的指导思想。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-15",
+      "source": "congress",
+      "number": 15,
+      "type": "single",
+      "prompt": "哪一次全国代表大会将习近平新时代中国特色社会主义思想确立为党的指导思想？",
+      "options": [
+        "中共十九大",
+        "中共十七大",
+        "中共十八大",
+        "中共二十大"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "2017年，中共十九大将这一思想确立为党的指导思想并写入党章。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-16",
+      "source": "congress",
+      "number": 16,
+      "type": "single",
+      "prompt": "哪一次全国代表大会提出以中国式现代化全面推进中华民族伟大复兴？",
+      "options": [
+        "中共十七大",
+        "中共十八大",
+        "中共十九大",
+        "中共二十大"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "2022年，中共二十大报告阐述新时代新征程中国共产党的中心任务。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-17",
+      "source": "congress",
+      "number": 17,
+      "type": "single",
+      "prompt": "哪次会议推动党和国家工作中心转移到经济建设上来，并作出实行改革开放的历史性决策？",
+      "options": [
+        "十一届六中全会",
+        "十二届三中全会",
+        "十四届三中全会",
+        "十一届三中全会"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "1978年12月，十一届三中全会实现党和国家工作中心战略转移，开启改革开放和社会主义现代化建设新时期。",
+      "references": [
+        {
+          "title": "共产党员网 · 党史上的三中全会",
+          "url": "https://www.12371.cn/2024/07/19/ARTI1721344517308762.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-18",
+      "source": "congress",
+      "number": 18,
+      "type": "single",
+      "prompt": "关于中共十一大与十二大的召开年份，哪组配对正确？",
+      "options": [
+        "中共十一大于1978年举行，中共十二大于1982年举行",
+        "中共十一大于1977年举行，中共十二大于1987年举行",
+        "中共十一大于1977年举行，中共十二大于1982年举行",
+        "中共十一大于1976年举行，中共十二大于1984年举行"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "十一大召开于1977年8月，十一届三中全会召开于1978年12月，十二大召开于1982年9月。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        },
+        {
+          "title": "共产党员网 · 党史上的三中全会",
+          "url": "https://www.12371.cn/2024/07/19/ARTI1721344517308762.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-19",
+      "source": "congress",
+      "number": 19,
+      "type": "single",
+      "prompt": "在1969年召开的中共九大与1977年召开的中共十一大之间，哪次党代会于1973年在北京举行？",
+      "options": [
+        "中共八大",
+        "中共十二大",
+        "中共十大",
+        "中共十三大"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "九大、十大、十一大分别召开于1969年、1973年、1977年。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-20",
+      "source": "congress",
+      "number": 20,
+      "type": "single",
+      "prompt": "哪次党代会报告首次把全面建设小康社会作为大会主题的重要内容？",
+      "options": [
+        "中共十三大",
+        "中共十六大",
+        "中共十四大",
+        "中共十九大"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "中共十六大报告围绕全面建设小康社会展开。十九大提出决胜全面建成小康社会。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-congress-21",
+      "source": "congress",
+      "number": 21,
+      "type": "single",
+      "prompt": "下列哪项属于中共十七大报告的主题表述？",
+      "options": [
+        "为夺取全面建设小康社会新胜利而奋斗",
+        "沿着有中国特色的社会主义道路前进",
+        "决胜全面建成小康社会",
+        "全面建设社会主义现代化国家"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "2007年十七大报告以夺取全面建设小康社会新胜利为主题的一部分。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-current-1",
+      "source": "current",
+      "number": 1,
+      "type": "single",
+      "prompt": "党的二十届五中全会于何时举行？",
+      "options": [
+        "2025年10月20日至23日",
+        "2026年9月26日至29日",
+        "2026年10月26日至29日",
+        "2026年11月26日至29日"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "据公报，党的二十届五中全会于2026年10月26日至29日在北京举行。",
+      "references": [
+        {
+          "title": "新华社 · 二十届五中全会公报",
+          "url": "https://www.samr.gov.cn/jjz/ywdt/art/2026/art_039a84dda36040b980419f03fc874e23.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-current-2",
+      "source": "current",
+      "number": 2,
+      "type": "single",
+      "prompt": "党的二十届五中全会审议通过了哪项决定？",
+      "options": [
+        "关于进一步全面深化改革、推进中国式现代化的决定",
+        "关于加强党的执政能力建设的决定",
+        "《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》",
+        "关于深化党和国家机构改革的决定"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "五中全会公报列明通过的文件及会议议程。辨析时要将全会届次与文件标题配对。",
+      "references": [
+        {
+          "title": "新华社 · 二十届五中全会公报",
+          "url": "https://www.samr.gov.cn/jjz/ywdt/art/2026/art_039a84dda36040b980419f03fc874e23.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-current-3",
+      "source": "current",
+      "number": 3,
+      "type": "multiple",
+      "prompt": "2026年树立和践行正确政绩观学习教育的总要求包括什么？",
+      "options": [
+        "立党为公",
+        "为民造福",
+        "科学决策",
+        "真抓实干"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "analysis": "中办印发的通知把立党为公、为民造福、科学决策、真抓实干列为总要求。",
+      "references": [
+        {
+          "title": "新华社 · 正确政绩观学习教育通知（《人民日报海外版》刊载）",
+          "url": "https://paper.people.com.cn/rmrbhwb/pc/attachement/202602/24/75cd94ac-6fe0-4f00-b86c-a7f4f5f16780.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-current-4",
+      "source": "current",
+      "number": 4,
+      "type": "single",
+      "prompt": "中办《通知》安排正确政绩观学习教育在什么时段开展？",
+      "options": [
+        "2026年春节假期后启动、7月底基本结束",
+        "2025年底启动、次年春节前结束",
+        "2026年国庆节后启动、年底结束",
+        "2026年7月底启动、10月底基本结束"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "据中办《通知》，学习教育在全党开展，2026年春节假期后启动、7月底基本结束。",
+      "references": [
+        {
+          "title": "新华社 · 正确政绩观学习教育通知（《人民日报海外版》刊载）",
+          "url": "https://paper.people.com.cn/rmrbhwb/pc/attachement/202602/24/75cd94ac-6fe0-4f00-b86c-a7f4f5f16780.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-current-5",
+      "source": "current",
+      "number": 5,
+      "type": "single",
+      "prompt": "2026年修订的《中国共产党发展党员工作细则》要求始终把什么放在首位？",
+      "options": [
+        "工作年限",
+        "专业资格",
+        "学历层次",
+        "政治标准"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "《细则》第三条要求坚持党章规定的党员标准，始终把政治标准放在首位。",
+      "references": [
+        {
+          "title": "新华社 · 2026年《中国共产党发展党员工作细则》全文",
+          "url": "https://news.cctv.cn/2026/05/18/ARTIrhjvrAi0TRI2qV4BU8Jv260518.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-current-6",
+      "source": "current",
+      "number": 6,
+      "type": "boolean",
+      "prompt": "按2026年修订的《细则》，拟列为发展对象的流动人员，应当在流出地和流入地同时公示。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "《细则》第十三条明确了两地同时公示的要求。一般公示期不少于五个工作日。",
+      "references": [
+        {
+          "title": "新华社 · 2026年《中国共产党发展党员工作细则》全文",
+          "url": "https://news.cctv.cn/2026/05/18/ARTIrhjvrAi0TRI2qV4BU8Jv260518.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-current-7",
+      "source": "current",
+      "number": 7,
+      "type": "single",
+      "prompt": "2026年修订的《细则》规定，拟列为发展对象的公示期最短为多少？",
+      "options": [
+        "三个工作日",
+        "五个工作日",
+        "七个工作日",
+        "十个工作日"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "《细则》第十三条规定公示期不少于五个工作日。",
+      "references": [
+        {
+          "title": "新华社 · 2026年《中国共产党发展党员工作细则》全文",
+          "url": "https://news.cctv.cn/2026/05/18/ARTIrhjvrAi0TRI2qV4BU8Jv260518.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-current-8",
+      "source": "current",
+      "number": 8,
+      "type": "multiple",
+      "prompt": "下列哪些要求见于2026年修订的《细则》第三条？",
+      "options": [
+        "坚持入党自愿原则",
+        "坚持个别吸收原则",
+        "成熟一个，发展一个",
+        "用集中审批代替个别吸收"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "analysis": "第三条将入党自愿、个别吸收和成熟一个发展一个列入基本要求。",
+      "references": [
+        {
+          "title": "新华社 · 2026年《中国共产党发展党员工作细则》全文",
+          "url": "https://news.cctv.cn/2026/05/18/ARTIrhjvrAi0TRI2qV4BU8Jv260518.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-school-1",
+      "source": "school",
+      "number": 1,
+      "type": "single",
+      "prompt": "2026年6月6日，东南大学举行建校多少周年暨九龙湖校区启用多少周年发展大会？",
+      "options": [
+        "建校124周年，九龙湖校区启用20周年",
+        "建校123周年，九龙湖校区启用20周年",
+        "建校124周年，九龙湖校区启用25周年",
+        "建校125周年，九龙湖校区启用20周年"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "两项周年于2026年同庆，发展大会在九龙湖校区举行。",
+      "references": [
+        {
+          "title": "东南大学 · 建校124周年暨九龙湖校区启用20周年发展大会",
+          "url": "https://news.seu.edu.cn/2026/0606/c5515a570447/page.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-school-2",
+      "source": "school",
+      "number": 2,
+      "type": "fill",
+      "prompt": "2026年校庆发展大会上，东南大学与江宁区联合发布了哪一校区所对应的创新生态圈建设方案？",
+      "fields": [
+        {
+          "label": "填写答案",
+          "accepted": [
+            "九龙湖",
+            "九龙湖校区",
+            "九龙湖创新生态圈"
+          ]
+        }
+      ],
+      "analysis": "校地双方发布东南大学九龙湖创新生态圈建设方案。",
+      "references": [
+        {
+          "title": "东南大学 · 建校124周年暨九龙湖校区启用20周年发展大会",
+          "url": "https://news.seu.edu.cn/2026/0606/c5515a570447/page.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-school-3",
+      "source": "school",
+      "number": 3,
+      "type": "single",
+      "prompt": "东南大学于2026年7月披露，学校共有多少项成果获得2025年度国家科学技术奖？",
+      "options": [
+        "5项",
+        "6项",
+        "7项",
+        "8项"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "其中5项由东南大学教授团队牵头，另有2项为东南大学参与项目。公布时间与奖励年度需要区分。",
+      "references": [
+        {
+          "title": "东南大学新闻网 · 2025年度国家科学技术奖获奖情况",
+          "url": "https://news.seu.edu.cn/2026/0709/c5541a576333/page.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-school-4",
+      "source": "school",
+      "number": 4,
+      "type": "single",
+      "prompt": "东南大学参与的 FAST 项目获得2025年度国家科学技术进步奖哪一等级？",
+      "options": [
+        "二等奖",
+        "一等奖",
+        "三等奖",
+        "特等奖"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "校方报道列明，“五百米口径球面射电望远镜（FAST）”获得国家科学技术进步奖一等奖。",
+      "references": [
+        {
+          "title": "东南大学新闻网 · 2025年度国家科学技术奖获奖情况",
+          "url": "https://news.seu.edu.cn/2026/0709/c5541a576333/page.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-college-1",
+      "source": "college",
+      "number": 1,
+      "type": "single",
+      "prompt": "从指引举例的徒步地点切入，梅园新村纪念馆主要纪念哪段在宁历史？",
+      "options": [
+        "中共代表团在南京同国民党政府进行谈判",
+        "国共在重庆签订《双十协定》",
+        "中共代表团在北平参加第一届全国政协",
+        "中共中央由西柏坡进驻北平"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "1946年5月至1947年3月，周恩来率中共代表团在梅园新村驻地活动。注意与1945年的重庆谈判区分。",
+      "references": [
+        {
+          "title": "雨花台烈士陵园 · 梅园新村纪念馆",
+          "url": "https://yht.nanjing.gov.cn/rednanjing/hszxmap/202506/t20250611_5583676.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-college-2",
+      "source": "college",
+      "number": 2,
+      "type": "fill",
+      "prompt": "南京梅园新村一带曾是中共代表团驻地。1946年率团在宁开展谈判工作的负责人是谁？",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "周恩来"
+          ]
+        }
+      ],
+      "analysis": "梅园新村纪念馆介绍了周恩来率中共代表团在南京的工作。",
+      "references": [
+        {
+          "title": "雨花台烈士陵园 · 梅园新村纪念馆",
+          "url": "https://yht.nanjing.gov.cn/rednanjing/hszxmap/202506/t20250611_5583676.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-college-3",
+      "source": "college",
+      "number": 3,
+      "type": "boolean",
+      "prompt": "梅园新村纪念馆与雨花台烈士陵园对应的是同一处历史旧址。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "梅园新村对应中共代表团在宁谈判活动。雨花台烈士陵园纪念在雨花台等处牺牲的革命烈士。",
+      "references": [
+        {
+          "title": "雨花台烈士陵园 · 梅园新村纪念馆",
+          "url": "https://yht.nanjing.gov.cn/rednanjing/hszxmap/202506/t20250611_5583676.html"
+        },
+        {
+          "title": "雨花台烈士陵园 · 园区历史与纪念设施",
+          "url": "https://yht.nanjing.gov.cn/rednanjing/hszxmap/202506/t20250611_5583622.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-college-4",
+      "source": "college",
+      "number": 4,
+      "type": "single",
+      "prompt": "雨花台烈士陵园的纪念主题与下列哪项最直接相关？",
+      "options": [
+        "纪念人民解放军渡江解放南京",
+        "保存国共和谈代表团办公地",
+        "缅怀在南京雨花台等地牺牲的革命先烈",
+        "纪念近代南京首座长江大桥通车"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "陵园依托雨花台的革命历史建设，馆藏、遗址和纪念设施围绕雨花英烈展开。",
+      "references": [
+        {
+          "title": "雨花台烈士陵园 · 园区历史与纪念设施",
+          "url": "https://yht.nanjing.gov.cn/rednanjing/hszxmap/202506/t20250611_5583622.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-college-5",
+      "source": "college",
+      "number": 5,
+      "type": "single",
+      "prompt": "东南大学交通学院陈峻教授团队参与的哪项成果获得2025年度国家科学技术进步奖二等奖？",
+      "options": [
+        "全线控强容错商用车底盘关键技术与应用",
+        "大城市复杂交通系统智能推演与精准调控关键技术及应用",
+        "长大桥梁强／台风效应感知、预测与协同控制关键技术及应用",
+        "生物质定向热转化关键技术与装备"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "获奖报道分别列出学校牵头和参与项目。陈峻团队参与的是大城市复杂交通系统智能推演与精准调控项目。",
+      "references": [
+        {
+          "title": "东南大学新闻网 · 2025年度国家科学技术奖获奖情况",
+          "url": "https://news.seu.edu.cn/2026/0709/c5541a576333/page.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-college-6",
+      "source": "college",
+      "number": 6,
+      "type": "single",
+      "prompt": "在交通学院学生党支部参与的“桥见长江”活动中，大家参观的江心洲长江大桥通常称为南京长江几桥？",
+      "options": [
+        "南京长江二桥",
+        "南京长江三桥",
+        "南京长江五桥",
+        "南京长江四桥"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "江心洲长江大桥即南京长江五桥。活动涉及三桥、五桥和“南京眼”步行桥。",
+      "references": [
+        {
+          "title": "南京市公共工程建设中心 · “桥见长江”联学共建活动",
+          "url": "https://gjzx.nanjing.gov.cn/jgdj/202609/t20260928_5918743.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-college-7",
+      "source": "college",
+      "number": 7,
+      "type": "boolean",
+      "prompt": "东南大学交通学院2026年9月召开了树立和践行正确政绩观学习教育总结会。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "学院官网于9月22日发布总结会报道。可以将这项学院活动与中办学习教育通知对照复习。",
+      "references": [
+        {
+          "title": "东南大学交通学院 · 正确政绩观学习教育总结会",
+          "url": "https://tc.seu.edu.cn/_t2411/2026/0922/c25664a584199/page.htm"
+        },
+        {
+          "title": "新华社 · 正确政绩观学习教育通知（《人民日报海外版》刊载）",
+          "url": "https://paper.people.com.cn/rmrbhwb/pc/attachement/202602/24/75cd94ac-6fe0-4f00-b86c-a7f4f5f16780.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-transport-1",
+      "source": "transport",
+      "number": 1,
+      "type": "single",
+      "prompt": "2026年全国交通运输工作会议实际于何时召开？",
+      "options": [
+        "2026年1月",
+        "2026年3月",
+        "2025年12月",
+        "2026年12月"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "会议于2025年12月召开，会议名称中的2026年对应所部署的交通运输工作。",
+      "references": [
+        {
+          "title": "交通运输部 · 2026年全国交通运输工作会议",
+          "url": "https://www.mot.gov.cn/zhuanti/2026jtgzhy/xinwenbd/202512/t20251223_4182674.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-transport-2",
+      "source": "transport",
+      "number": 2,
+      "type": "multiple",
+      "prompt": "2026年全国交通运输工作会议概括的“三个转向”涉及哪些方面？",
+      "options": [
+        "综合交通运输体系的推进方式",
+        "发展动能",
+        "增长模式",
+        "交通运输主管部门的行政级别"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "analysis": "三个转向分别涉及一体融合推进、结构优化与数智绿色赋能、做优增量和提质存量。",
+      "references": [
+        {
+          "title": "交通运输部 · 2026年全国交通运输工作会议",
+          "url": "https://www.mot.gov.cn/zhuanti/2026jtgzhy/xinwenbd/202512/t20251223_4182674.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-transport-3",
+      "source": "transport",
+      "number": 3,
+      "type": "single",
+      "prompt": "按“十五五”规划纲要的表述，哪种运输方式以“八纵八横”表述主通道？",
+      "options": [
+        "高速铁路",
+        "内河高等级航道",
+        "城市轨道交通",
+        "全国高速公路"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "规划纲要提出基本建成“八纵八横”高速铁路主通道和国家高速公路网。",
+      "references": [
+        {
+          "title": "交通运输部 · “十五五”规划纲要的交通运输部署",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202603/t20260316_4201890.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-transport-4",
+      "source": "transport",
+      "number": 4,
+      "type": "single",
+      "prompt": "交通运输部报道列举的2026年开工项目中，哪项位于江苏并属于过江通道工程？",
+      "options": [
+        "苏通第二过江通道",
+        "四川南江至三台高速公路",
+        "京港澳高速公路",
+        "琼州海峡港航一体化项目"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "交通运输部报道将苏通第二过江通道列为已开工的重大项目之一。",
+      "references": [
+        {
+          "title": "交通运输部 · “十五五”交通重大工程",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202604/t20260429_4204538.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-transport-5",
+      "source": "transport",
+      "number": 5,
+      "type": "boolean",
+      "prompt": "2026年开工的苏通大桥安全韧性提升工程，服务对象是已经运营的苏通大桥。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "安全韧性提升工程针对既有桥梁。苏通第二过江通道是另一个建设项目。",
+      "references": [
+        {
+          "title": "交通运输部 · 苏通大桥安全韧性提升工程开工",
+          "url": "https://www.mot.gov.cn/xinwen/tupianxinwen/202606/t20260602_4206714.html"
+        },
+        {
+          "title": "交通运输部 · “十五五”交通重大工程",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202604/t20260429_4204538.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-transport-6",
+      "source": "transport",
+      "number": 6,
+      "type": "single",
+      "prompt": "现代化都市圈综合交通运输体系相关指导意见中，哪项实践最贴近跨方式一体衔接？",
+      "options": [
+        "市内公交取消与铁路站的换乘服务",
+        "铁路站点与周边公交站分开规划",
+        "市域郊铁路与城市轨道交通、常规公交协同接驳",
+        "在出行需求不变时只增加换乘距离"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "相关意见从都市圈整体出发，推动不同方式有效衔接，改善通勤通达与服务。",
+      "references": [
+        {
+          "title": "交通运输部等 · 完善现代化都市圈综合交通运输体系的指导意见",
+          "url": "https://xxgk.mot.gov.cn/jigou/zhghs/202606/t20260630_4208509.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-transport-7",
+      "source": "transport",
+      "number": 7,
+      "type": "single",
+      "prompt": "以下哪项工作最贴近《绿色交通发展“十五五”规划》的政策方向？",
+      "options": [
+        "把既有铁路货运全部改为公路短驳",
+        "推广新能源清洁能源运输装备并配套补能设施",
+        "取消交通运输节能减排管理",
+        "以增加能源消耗作为建设目标"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "绿色交通规划关注运输装备低碳转型与基础设施配套。",
+      "references": [
+        {
+          "title": "交通运输部等 · 《绿色交通发展“十五五”规划》",
+          "url": "https://xxgk.mot.gov.cn/2020/jigou/zhghs/202611/t20261120_4228121.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-transport-8",
+      "source": "transport",
+      "number": 8,
+      "type": "single",
+      "prompt": "交通运输工作会议所说的增长模式转向，主要强调什么？",
+      "options": [
+        "做优增量、提质存量",
+        "单纯扩大新增建设规模",
+        "停止既有设施更新",
+        "各种运输方式分别布局、各自成网"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "会议提出由大规模增量扩张转向以做优增量、提质存量为主导的内涵式发展。",
+      "references": [
+        {
+          "title": "交通运输部 · 2026年全国交通运输工作会议",
+          "url": "https://www.mot.gov.cn/zhuanti/2026jtgzhy/xinwenbd/202512/t20251223_4182674.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-clues-1",
+      "source": "clues",
+      "number": 1,
+      "type": "clue",
+      "prompt": "猜人物",
+      "clues": [
+        "她长期在云南山区从事教育工作。",
+        "她所在学校为当地女孩提供免费高中教育。",
+        "她创办了丽江华坪女子高级中学，获授“七一勋章”。"
+      ],
+      "fields": [
+        {
+          "label": "填写答案",
+          "accepted": [
+            "张桂梅"
+          ]
+        }
+      ],
+      "analysis": "张桂梅长期扎根云南华坪，推动贫困山区女孩获得继续受教育的机会。",
+      "references": [
+        {
+          "title": "中共中央 · 关于授予“七一勋章”的决定",
+          "url": "https://www.mod.gov.cn/gfbw/qwfb/4888385.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-clues-2",
+      "source": "clues",
+      "number": 2,
+      "type": "clue",
+      "prompt": "猜人物",
+      "clues": [
+        "她长期从事妇女和社会工作，参加过五四运动。",
+        "她是天津觉悟社成员，后来参与筹建全国妇联。",
+        "她与周恩来于1925年结婚，曾任全国政协主席。"
+      ],
+      "fields": [
+        {
+          "label": "填写答案",
+          "accepted": [
+            "邓颖超"
+          ]
+        }
+      ],
+      "analysis": "邓颖超是中国妇女运动的重要领导人，1983年当选第六届全国政协主席。",
+      "references": [
+        {
+          "title": "全国政协 · 邓颖超生平",
+          "url": "https://www.cppcc.gov.cn/2011/09/26/ARTI1317001118734109.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-clues-3",
+      "source": "clues",
+      "number": 3,
+      "type": "clue",
+      "prompt": "猜地点",
+      "clues": [
+        "这处旧址位于南京。",
+        "1946年中共代表团曾在此驻留并开展谈判工作。",
+        "纪念馆名称直接取自代表团驻地所在街巷。"
+      ],
+      "fields": [
+        {
+          "label": "填写答案",
+          "accepted": [
+            "梅园新村",
+            "梅园新村纪念馆",
+            "中共代表团梅园新村纪念馆",
+            "中国共产党代表团梅园新村纪念馆"
+          ]
+        }
+      ],
+      "analysis": "梅园新村旧址见证了周恩来率领中共代表团在南京工作的一段历史。",
+      "references": [
+        {
+          "title": "雨花台烈士陵园 · 梅园新村纪念馆",
+          "url": "https://yht.nanjing.gov.cn/rednanjing/hszxmap/202506/t20250611_5583676.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-clues-4",
+      "source": "clues",
+      "number": 4,
+      "type": "clue",
+      "prompt": "猜战役",
+      "clues": [
+        "南京有一座以这场战役命名的胜利纪念馆。",
+        "战役发生于1949年春，涉及突破长江防线。",
+        "南京在战役期间于4月23日解放。"
+      ],
+      "fields": [
+        {
+          "label": "填写答案",
+          "accepted": [
+            "渡江战役"
+          ]
+        }
+      ],
+      "analysis": "渡江战役期间，人民解放军突破长江防线并于1949年4月23日解放南京。",
+      "references": [
+        {
+          "title": "雨花台烈士陵园 · 渡江胜利纪念馆",
+          "url": "https://yht.nanjing.gov.cn/rednanjing/hszxmap/202506/t20250611_5583639.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-clues-5",
+      "source": "clues",
+      "number": 5,
+      "type": "clue",
+      "prompt": "猜文章",
+      "clues": [
+        "它写于1949年。",
+        "文章回顾了中国共产党成立以来的斗争经验。",
+        "原题有“纪念中国共产党二十八周年”的副标题。"
+      ],
+      "fields": [
+        {
+          "label": "填写答案",
+          "accepted": [
+            "论人民民主专政"
+          ]
+        }
+      ],
+      "analysis": "《论人民民主专政》写于1949年6月30日，论述国家政权的性质及其阶级基础。",
+      "references": [
+        {
+          "title": "毛泽东 · 《论人民民主专政》",
+          "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490630.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-clues-6",
+      "source": "clues",
+      "number": 6,
+      "type": "clue",
+      "prompt": "猜文艺作品",
+      "clues": [
+        "这是一部以少年成长为线索的红色影片。",
+        "片中有歌曲《映山红》。",
+        "主人公名叫潘冬子，片名含有一种发光的意象。"
+      ],
+      "fields": [
+        {
+          "label": "填写答案",
+          "accepted": [
+            "闪闪的红星"
+          ]
+        }
+      ],
+      "analysis": "《闪闪的红星》讲述潘冬子的成长。片中歌曲还有《红星歌》和《红星照我去战斗》。",
+      "references": [
+        {
+          "title": "央视网 · 《闪闪的红星》影视歌曲回顾",
+          "url": "https://tv.cctv.com/2010/12/08/VIDE1355589632355707.shtml"
+        },
+        {
+          "title": "央视网 · 民族歌剧《映山红》与电影《闪闪的红星》",
+          "url": "https://news.cctv.com/2024/02/07/ARTIqHqTp0GOVQpUa1qIDnmy240207.shtml"
+        },
+        {
+          "title": "央视网 · 《红星照我去战斗》",
+          "url": "https://tv.cctv.com/2025/03/31/VIDEgjQI92MPlXi3pjoyPZiw250331.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-clues-7",
+      "source": "clues",
+      "number": 7,
+      "type": "clue",
+      "prompt": "猜篇名",
+      "clues": [
+        "这是一首以秋日江天为背景的词。",
+        "作品写到橘子洲头和同学少年。",
+        "开篇以寒秋独立、湘江北去构成画面。"
+      ],
+      "fields": [
+        {
+          "label": "填写答案",
+          "accepted": [
+            "沁园春·长沙",
+            "沁园春 长沙"
+          ]
+        }
+      ],
+      "analysis": "《沁园春·长沙》从湘江秋景写到青年时期的抱负。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-clues-8",
+      "source": "clues",
+      "number": 8,
+      "type": "clue",
+      "prompt": "猜会议",
+      "clues": [
+        "会议召开于1945年。",
+        "会址在延安，会议主题和团结抗战、争取胜利有关。",
+        "大会把毛泽东思想确立为党的指导思想。"
+      ],
+      "fields": [
+        {
+          "label": "填写答案",
+          "accepted": [
+            "中共七大",
+            "党的七大",
+            "中国共产党第七次全国代表大会",
+            "七大"
+          ]
+        }
+      ],
+      "analysis": "中共七大于1945年在延安召开。毛泽东在会上作《论联合政府》政治报告。",
+      "references": [
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-people-1",
+      "source": "people",
+      "number": 1,
+      "type": "single",
+      "prompt": "“半条棉被”故事发生在湖南汝城沙洲村。三位女红军把半条棉被留给了哪位乡亲？",
+      "analysis": "三位女红军借宿沙洲村徐解秀家，离开时剪下半条棉被留给她。",
+      "references": [
+        {
+          "title": "湖南省政府 · “半条被子的温暖”专题陈列馆",
+          "url": "https://www.hunan.gov.cn/hnszf/c101482/202108/t20210830_20409697.html"
+        }
+      ],
+      "previousType": "fill",
+      "options": [
+        "徐解秀",
+        "贺子珍",
+        "刘胡兰",
+        "赵一曼"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "id": "2026-finals-people-2",
+      "source": "people",
+      "number": 2,
+      "type": "single",
+      "prompt": "《金色的鱼钩》故事中，炊事班长做鱼钩的直接目的是？",
+      "options": [
+        "修补行军草鞋",
+        "制作警戒用具",
+        "把鱼钩作为渡河测量工具",
+        "钓鱼煮汤，为途中掉队的病号补充食物"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "故事通过炊事班长照顾病号的情节表现长征过草地时官兵相互照顾。",
+      "references": [
+        {
+          "title": "中国军网 · 《“金色的鱼钩”永放光芒》",
+          "url": "https://www.81.mil.cn/yw_208727/16488770.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-people-3",
+      "source": "people",
+      "number": 3,
+      "type": "single",
+      "prompt": "于都中央红军长征出发纪念馆展出的一双绣球草鞋，和哪位老红军有关？",
+      "options": [
+        "萧华",
+        "谢志坚",
+        "王稼祥",
+        "刘伯承"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "这双草鞋曾由老红军谢志坚在长征途中穿用，后由他捐给纪念馆。鞋尖上系着一对红绣球。",
+      "references": [
+        {
+          "title": "新华社 · 一双绣球草鞋的故事",
+          "url": "https://www.xinhuanet.com/2021-05/27/c_1127490258.htm"
+        },
+        {
+          "title": "中国军网 · 长征中的绣球草鞋",
+          "url": "https://www.81.mil.cn/yw_208727/16440079.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-people-4",
+      "source": "people",
+      "number": 4,
+      "type": "single",
+      "prompt": "1935年遵义会议后，负责军事指挥的三人小组由谁组成？",
+      "options": [
+        "毛泽东、朱德、彭德怀",
+        "周恩来、博古、李德",
+        "毛泽东、周恩来、王稼祥",
+        "毛泽东、张闻天、刘伯承"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "遵义会议后，在贵州苟坝一带组建毛泽东、周恩来、王稼祥三人军事指挥小组。",
+      "references": [
+        {
+          "title": "中共贵州省委党史研究室 · 中央红军长征在贵州",
+          "url": "https://www.dswxyjy.org.cn/n1/2026/0722/c244516-40765893.html"
+        },
+        {
+          "title": "人民网党史频道 · 长征途中中共中央召开过哪些重要会议",
+          "url": "https://dangshi.people.com.cn/n1/2021/1129/c436975-32294130.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-meetings-1",
+      "source": "meetings",
+      "number": 1,
+      "type": "single",
+      "prompt": "哪次会议通过关于战略方针的决定，明确向贵州转兵？",
+      "options": [
+        "猴场会议",
+        "黎平会议",
+        "遵义会议",
+        "苟坝会议"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "1934年12月18日，黎平会议通过战略方针决定，确定向贵州转兵。",
+      "references": [
+        {
+          "title": "中共贵州省委党史研究室 · 中央红军长征在贵州",
+          "url": "https://www.dswxyjy.org.cn/n1/2026/0722/c244516-40765893.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-meetings-2",
+      "source": "meetings",
+      "number": 2,
+      "type": "single",
+      "prompt": "遵义会议召开的时间是哪一项？",
+      "options": [
+        "1935年1月15日至17日",
+        "1934年12月12日至14日",
+        "1935年2月5日至9日",
+        "1936年10月9日至11日"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "遵义会议于1935年1月15日至17日举行。长征胜利90周年大会讲话强调它开启党独立自主解决中国革命实际问题的新阶段。",
+      "references": [
+        {
+          "title": "中共贵州省委党史研究室 · 中央红军长征在贵州",
+          "url": "https://www.dswxyjy.org.cn/n1/2026/0722/c244516-40765893.html"
+        },
+        {
+          "title": "新华社 · 长征胜利90周年大会讲话",
+          "url": "https://cpc.people.com.cn/n1/2026/1022/c64094-40819687.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-meetings-3",
+      "source": "meetings",
+      "number": 3,
+      "type": "single",
+      "prompt": "哪组地点与1936年10月红军三大主力实现会师的进程有关？",
+      "options": [
+        "黎平、猴场",
+        "安顺场、泸定",
+        "于都、瑞金",
+        "会宁、将台堡"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "会师进程包含甘肃会宁会师和今宁夏西吉将台堡会师。指引采用1936年10月作为长征结束时间。",
+      "references": [
+        {
+          "title": "国防部 · 红军长征中的会师",
+          "url": "https://www.mod.gov.cn/gfbw/gfjy_index/jt_214147/16418520.html"
+        },
+        {
+          "title": "新华社 · 长征胜利90周年大会讲话",
+          "url": "https://cpc.people.com.cn/n1/2026/1022/c64094-40819687.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-meetings-4",
+      "source": "meetings",
+      "number": 4,
+      "type": "single",
+      "prompt": "以下哪组时间与事件的先后关系正确？",
+      "options": [
+        "遵义会议 → 黎平会议 → 苟坝会议 → 会宁会师",
+        "黎平会议 → 苟坝会议 → 遵义会议 → 会宁会师",
+        "黎平会议 → 遵义会议 → 苟坝会议 → 会宁会师",
+        "黎平会议 → 遵义会议 → 会宁会师 → 苟坝会议"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "黎平会议于1934年12月召开，遵义会议和苟坝会议分别于1935年1月和3月召开，会宁会师在1936年10月。",
+      "references": [
+        {
+          "title": "中共贵州省委党史研究室 · 中央红军长征在贵州",
+          "url": "https://www.dswxyjy.org.cn/n1/2026/0722/c244516-40765893.html"
+        },
+        {
+          "title": "国防部 · 红军长征中的会师",
+          "url": "https://www.mod.gov.cn/gfbw/gfjy_index/jt_214147/16418520.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-battles-1",
+      "source": "battles",
+      "number": 1,
+      "type": "single",
+      "prompt": "《长征组歌》的《突破封锁线》写到夜渡于都河与抢渡哪一条江？",
+      "options": [
+        "乌江",
+        "湘江",
+        "金沙江",
+        "大渡河"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "曲中从于都河联系到湘江。记忆时可将湘江战役与中央红军长征早期突破封锁线联系起来。",
+      "references": [
+        {
+          "title": "湖北省文联 · 《长征组歌》分曲与歌词",
+          "url": "https://www.hbwy.org.cn/c/2021/04/08/45932.shtml"
+        },
+        {
+          "title": "新华社 · 长征胜利90周年大会讲话",
+          "url": "https://cpc.people.com.cn/n1/2026/1022/c64094-40819687.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-battles-2",
+      "source": "battles",
+      "number": 2,
+      "type": "single",
+      "prompt": "安顺场强渡和飞夺泸定桥，都与夺取哪一条河的通行条件直接相关？",
+      "options": [
+        "大渡河",
+        "金沙江",
+        "湘江",
+        "乌江"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "强渡大渡河发生在安顺场，随后红军夺取同在大渡河上的泸定桥。《飞越大渡河》写到两处。",
+      "references": [
+        {
+          "title": "湖北省文联 · 《长征组歌》分曲与歌词",
+          "url": "https://www.hbwy.org.cn/c/2021/04/08/45932.shtml"
+        },
+        {
+          "title": "新华社 · 长征胜利90周年大会讲话",
+          "url": "https://cpc.people.com.cn/n1/2026/1022/c64094-40819687.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-battles-3",
+      "source": "battles",
+      "number": 3,
+      "type": "single",
+      "prompt": "《长征组歌》第七曲《到吴起镇》写到哪次攻克险要关隘的战斗？",
+      "options": [
+        "腊子口战斗",
+        "湘江战役",
+        "直罗镇战役",
+        "飞夺泸定桥"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "《到吴起镇》写到腊子口和六盘山。《祝捷》写到直罗镇。",
+      "references": [
+        {
+          "title": "湖北省文联 · 《长征组歌》分曲与歌词",
+          "url": "https://www.hbwy.org.cn/c/2021/04/08/45932.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-battles-4",
+      "source": "battles",
+      "number": 4,
+      "type": "single",
+      "prompt": "下列哪一组战事均能在《长征组歌》的歌词中找到对应？",
+      "options": [
+        "湘江战役、台儿庄战役、飞夺泸定桥",
+        "湘江战役、四渡赤水、飞夺泸定桥",
+        "四渡赤水、平型关战斗、飞夺泸定桥",
+        "湘江战役、四渡赤水、渡江战役"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "湘江战役、四渡赤水、飞夺泸定桥的线索依次见《突破封锁线》《四渡赤水出奇兵》《飞越大渡河》。平型关战斗发生在抗日战争时期。",
+      "references": [
+        {
+          "title": "湖北省文联 · 《长征组歌》分曲与歌词",
+          "url": "https://www.hbwy.org.cn/c/2021/04/08/45932.shtml"
+        }
+      ],
+      "previousType": "multiple"
+    },
+    {
+      "id": "2026-finals-march-text-1",
+      "source": "march-text",
+      "number": 1,
+      "type": "single",
+      "prompt": "写到五岭、乌蒙、金沙江与大渡河的长征主题七律，篇名是什么？",
+      "analysis": "《七律·长征》用山岭、江河等地理意象串联长征的重要行程。",
+      "references": [
+        {
+          "title": "人民网党史频道 · 从毛泽东诗词感悟长征",
+          "url": "https://dangshi.people.com.cn/n1/2016/0824/c85037-28662162-2.html"
+        }
+      ],
+      "previousType": "fill",
+      "options": [
+        "清平乐·六盘山",
+        "七律·人民解放军占领南京",
+        "七律·长征",
+        "念奴娇·昆仑"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "id": "2026-finals-march-text-2",
+      "source": "march-text",
+      "number": 2,
+      "type": "single",
+      "prompt": "以娄山关为题、写到号声、霜月和重新迈步越关的词，篇名是什么？",
+      "options": [
+        "《清平乐·六盘山》",
+        "《忆秦娥·娄山关》",
+        "《念奴娇·昆仑》",
+        "《西江月·井冈山》"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "娄山关、军号和西风构成这首词的场景。六盘山词写雁、长城以及西风中的红旗。",
+      "references": [
+        {
+          "title": "人民网党史频道 · 从毛泽东诗词感悟长征",
+          "url": "https://dangshi.people.com.cn/n1/2016/0824/c85037-28662162-2.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-march-text-3",
+      "source": "march-text",
+      "number": 3,
+      "type": "single",
+      "prompt": "哪篇报告写于1935年12月，在论述抗日策略时也回顾了长征的意义？",
+      "options": [
+        "《论反对日本帝国主义的策略》",
+        "《论持久战》",
+        "《中国共产党在抗日时期的任务》",
+        "《抗日游击战争的战略问题》"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "毛泽东在瓦窑堡会议后向党的活动分子作此报告，谈到长征的历史作用。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-march-text-4",
+      "source": "march-text",
+      "number": 4,
+      "type": "single",
+      "prompt": "“不到长城非好汉”出自哪一篇？",
+      "options": [
+        "《清平乐·会昌》",
+        "《念奴娇·昆仑》",
+        "《十六字令三首》",
+        "《清平乐·六盘山》"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "这句出自《清平乐·六盘山》。同一首词也写到六盘山和西风中的红旗。",
+      "references": [
+        {
+          "title": "人民网党史频道 · 从毛泽东诗词感悟长征",
+          "url": "https://dangshi.people.com.cn/n1/2016/0824/c85037-28662162-2.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-song-clips-1",
+      "source": "song-clips",
+      "number": 1,
+      "type": "fill",
+      "prompt": "哪一套大型声乐作品以萧华所写的十首长征诗歌为基础，分曲包含《告别》和《大会师》？",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "长征组歌",
+            "长征组歌红军不怕远征难",
+            "红军不怕远征难"
+          ]
+        }
+      ],
+      "analysis": "作品全称为《长征组歌——红军不怕远征难》。研读曲目也可用来复核长征战斗的备赛范围。",
+      "references": [
+        {
+          "title": "中国军网 · 萧华与《长征组歌》",
+          "url": "https://www.81.mil.cn/wh_208594/16478987.html"
+        },
+        {
+          "title": "央视网 · 《长征组歌》演出",
+          "url": "https://tv.cctv.com/2009/08/31/VIDE1372319908645399.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-song-clips-2",
+      "source": "song-clips",
+      "number": 2,
+      "type": "single",
+      "prompt": "《长征组歌》的首曲是哪一首？",
+      "options": [
+        "《突破封锁线》",
+        "《大会师》",
+        "《告别》",
+        "《到吴起镇》"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "作品以中央红军离开根据地的《告别》开篇，以《大会师》收束。",
+      "references": [
+        {
+          "title": "湖北省文联 · 《长征组歌》分曲与歌词",
+          "url": "https://www.hbwy.org.cn/c/2021/04/08/45932.shtml"
+        },
+        {
+          "title": "央视网 · 《长征组歌》演出",
+          "url": "https://tv.cctv.com/2009/08/31/VIDE1372319908645399.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-song-clips-3",
+      "source": "song-clips",
+      "number": 3,
+      "type": "single",
+      "prompt": "吟唱至走出草地、抵达陕北的叙事进程，紧接《过雪山草地》的分曲是哪首？",
+      "options": [
+        "《大会师》",
+        "《到吴起镇》",
+        "《飞越大渡河》",
+        "《祝捷》"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "组歌第六曲《过雪山草地》之后是第七曲《到吴起镇》。",
+      "references": [
+        {
+          "title": "湖北省文联 · 《长征组歌》分曲与歌词",
+          "url": "https://www.hbwy.org.cn/c/2021/04/08/45932.shtml"
+        },
+        {
+          "title": "央视网 · 《长征组歌》演出",
+          "url": "https://tv.cctv.com/2009/08/31/VIDE1372319908645399.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-song-clips-4",
+      "source": "song-clips",
+      "number": 4,
+      "type": "fill",
+      "prompt": "哪首组歌词曲以战士机动转战为主题，歌名包含红军四次渡过的贵州、四川一带河流？",
+      "fields": [
+        {
+          "label": "曲名",
+          "accepted": [
+            "四渡赤水出奇兵"
+          ]
+        }
+      ],
+      "analysis": "《四渡赤水出奇兵》是《长征组歌》的第四曲。",
+      "references": [
+        {
+          "title": "湖北省文联 · 《长征组歌》分曲与歌词",
+          "url": "https://www.hbwy.org.cn/c/2021/04/08/45932.shtml"
+        },
+        {
+          "title": "央视网 · 《长征组歌》演出",
+          "url": "https://tv.cctv.com/2009/08/31/VIDE1372319908645399.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-song-clips-5",
+      "source": "song-clips",
+      "number": 5,
+      "type": "single",
+      "prompt": "《长征组歌》的哪一曲同时唱到安顺场和泸定桥？",
+      "options": [
+        "《突破封锁线》",
+        "《过雪山草地》",
+        "《报喜》",
+        "《飞越大渡河》"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "《飞越大渡河》把安顺场强渡和飞夺泸定桥写在同一分曲。",
+      "references": [
+        {
+          "title": "湖北省文联 · 《长征组歌》分曲与歌词",
+          "url": "https://www.hbwy.org.cn/c/2021/04/08/45932.shtml"
+        },
+        {
+          "title": "央视网 · 《长征组歌》演出",
+          "url": "https://tv.cctv.com/2009/08/31/VIDE1372319908645399.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-song-clips-6",
+      "source": "song-clips",
+      "number": 6,
+      "type": "fill",
+      "prompt": "电影《闪闪的红星》中，借对红军归来的期盼和山花盛开的意象表达情感的插曲，歌名是什么？",
+      "fields": [
+        {
+          "label": "曲名",
+          "accepted": [
+            "映山红"
+          ]
+        }
+      ],
+      "analysis": "《映山红》是《闪闪的红星》的插曲，作曲为傅庚辰。",
+      "references": [
+        {
+          "title": "央视网 · 民族歌剧《映山红》与电影《闪闪的红星》",
+          "url": "https://news.cctv.com/2024/02/07/ARTIqHqTp0GOVQpUa1qIDnmy240207.shtml"
+        },
+        {
+          "title": "央视网 · 《闪闪的红星》影视歌曲回顾",
+          "url": "https://tv.cctv.com/2010/12/08/VIDE1355589632355707.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-song-clips-7",
+      "source": "song-clips",
+      "number": 7,
+      "type": "single",
+      "prompt": "《红星照我去战斗》选自哪部电影？",
+      "options": [
+        "《英雄儿女》",
+        "《闪闪的红星》",
+        "《地道战》",
+        "《上甘岭》"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "央视音乐会节目单标注该歌出自《闪闪的红星》，王汝俊填词、傅庚辰作曲。",
+      "references": [
+        {
+          "title": "央视网 · 《红星照我去战斗》",
+          "url": "https://tv.cctv.com/2025/03/31/VIDEgjQI92MPlXi3pjoyPZiw250331.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-song-clips-8",
+      "source": "song-clips",
+      "number": 8,
+      "type": "single",
+      "prompt": "影片《闪闪的红星》中，在儿童合唱中常用坚定进行曲风格演绎、以红星作为指路意象的歌曲是哪首？",
+      "options": [
+        "《红星歌》",
+        "《映山红》",
+        "《红星照我去战斗》",
+        "《十送红军》"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "《红星歌》《映山红》《红星照我去战斗》都与影片有关，旋律、演唱风格和情境不同。",
+      "references": [
+        {
+          "title": "央视网 · 《闪闪的红星》影视歌曲回顾",
+          "url": "https://tv.cctv.com/2010/12/08/VIDE1355589632355707.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-song-clips-9",
+      "source": "song-clips",
+      "number": 9,
+      "type": "fill",
+      "prompt": "央视《国家记忆》曾制作红歌专题，主题曲通过分次送别表现群众对红军的依依惜别。歌名是什么？",
+      "fields": [
+        {
+          "label": "曲名",
+          "accepted": [
+            "十送红军"
+          ]
+        }
+      ],
+      "analysis": "《十送红军》在央视有歌曲演出和创作回顾节目。",
+      "references": [
+        {
+          "title": "央视网 · 歌声里的记忆《十送红军》",
+          "url": "https://tv.cctv.com/2019/05/08/VIDEP1JZDzMRZMwouQp1YuQ7190508.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-series-1",
+      "source": "film-series",
+      "number": 1,
+      "type": "fill",
+      "prompt": "猜电视剧。2026年10月在央视一套首播。全剧60集，从多路红军的视角呈现长征全过程。",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "伟大的长征"
+          ]
+        }
+      ],
+      "analysis": "《伟大的长征》于2026年10月9日在央视一套开播，是纪念红军长征胜利90周年的长征题材电视剧。",
+      "references": [
+        {
+          "title": "国家广播电视总局 · 《伟大的长征》开播",
+          "url": "https://www.nrta.gov.cn/art/2026/10/5/art_114_74173.html"
+        },
+        {
+          "title": "国家广播电视总局 · 2026年10月电视剧播出情况",
+          "url": "https://www.nrta.gov.cn/col/col114/art/2026/art_b4c75c8fc4bd4022b5b85942f4e82e08.html"
+        },
+        {
+          "title": "爱奇艺正版剧集 · 《伟大的长征》",
+          "url": "https://www.iqiyi.com/a_tvpbj5vrrx.html"
+        }
+      ],
+      "followUp": "2026-finals-film-support-9"
+    },
+    {
+      "id": "2026-finals-film-series-2",
+      "source": "film-series",
+      "number": 2,
+      "type": "fill",
+      "prompt": "猜电视剧。2026年9月在央视八套首播，全剧28集。作品聚焦懋功会师后红军在川西高原的行程与沿途民族团结故事。",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "征途"
+          ]
+        }
+      ],
+      "analysis": "《征途》于2026年9月26日在央视八套首播，着重表现懋功会师后的长征历程。",
+      "references": [
+        {
+          "title": "国家广播电视总局 · 《征途》首播",
+          "url": "https://www.nrta.gov.cn/art/2026/9/24/art_114_74120.html"
+        },
+        {
+          "title": "新华网 · 《征途》开播与叙事背景",
+          "url": "https://www.xinhuanet.com/ent/20260930/003a03e22ce947f3aab19b2ad0ea45c7/c.html"
+        },
+        {
+          "title": "爱奇艺正版剧集 · 《征途》",
+          "url": "https://www.iqiyi.com/a_120dnehjemp.html"
+        }
+      ],
+      "followUp": "2026-finals-film-support-10"
+    },
+    {
+      "id": "2026-finals-film-series-3",
+      "source": "film-series",
+      "number": 3,
+      "type": "fill",
+      "prompt": "猜电视剧。2025年在央视播出，以党的建军路线为主线，从1927年南昌起义写到红军长征早期的关键转折。",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "浴血荣光"
+          ]
+        }
+      ],
+      "analysis": "《浴血荣光》2025年播出。它的时间跨度包括建军初期、土地革命战争和部分长征历程。",
+      "references": [
+        {
+          "title": "央视网 · 电视剧《浴血荣光》节目页",
+          "url": "https://tv.cctv.com/2025/07/15/VIDAj3HiUXkxbDOG7TRLINqV250715.shtml"
+        }
+      ],
+      "followUp": "2026-finals-film-support-11"
+    },
+    {
+      "id": "2026-finals-film-clips-1",
+      "source": "film-clips",
+      "number": 1,
+      "type": "fill",
+      "prompt": "猜电影。央视长征影像馆将其列为新中国第一部长征题材电影，片名由描写山水遥远的四字成语组成。",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "万水千山"
+          ]
+        }
+      ],
+      "analysis": "按央视长征影像馆的电影条目，片名为《万水千山》。同名纪录片可作为另一个条目辨识。",
+      "references": [
+        {
+          "title": "央视网 · 电影《万水千山》",
+          "url": "https://tv.cctv.com/2013/11/05/VIDA1383643659297416.shtml"
+        },
+        {
+          "title": "央视网 · 长征影像馆",
+          "url": "https://dianshiju.cctv.com/special/czyxg/yxz/"
+        }
+      ],
+      "followUp": "2026-finals-film-support-1"
+    },
+    {
+      "id": "2026-finals-film-clips-2",
+      "source": "film-clips",
+      "number": 2,
+      "type": "fill",
+      "prompt": "猜电影。央视长征影像馆收录的作品以中央红军数次渡过赤水、摆脱围追堵截为主要线索。片名为四个字，直接点明战事。",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "四渡赤水"
+          ]
+        }
+      ],
+      "analysis": "影像馆列出的作品为《四渡赤水》。2026年上映的《四渡》另有其名。",
+      "references": [
+        {
+          "title": "央视网 · 长征影像馆",
+          "url": "https://dianshiju.cctv.com/special/czyxg/yxz/"
+        },
+        {
+          "title": "央视网 · 电影《四渡》贵阳首映",
+          "url": "https://local.cctv.com/2026/06/09/ARTIJX0HYR47BVwwkUZwBG5o260609.shtml"
+        }
+      ],
+      "followUp": "2026-finals-film-support-2"
+    },
+    {
+      "id": "2026-finals-film-clips-3",
+      "source": "film-clips",
+      "number": 3,
+      "type": "fill",
+      "prompt": "猜电影。片名直接采用河名，讲述红军在安顺场与泸定一带争取渡河通道的历史。",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "大渡河"
+          ]
+        }
+      ],
+      "analysis": "《大渡河》是央视长征影像馆收录的作品。安顺场、泸定桥均与大渡河相关。",
+      "references": [
+        {
+          "title": "央视网 · 长征影像馆",
+          "url": "https://dianshiju.cctv.com/special/czyxg/yxz/"
+        }
+      ],
+      "followUp": "2026-finals-film-support-3"
+    },
+    {
+      "id": "2026-finals-film-clips-4",
+      "source": "film-clips",
+      "number": 4,
+      "type": "fill",
+      "prompt": "猜电影。影片围绕红军通过彝族地区、刘伯承与小叶丹结盟的史事展开，片名包含一处地名。",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "彝海结盟"
+          ]
+        }
+      ],
+      "analysis": "《彝海结盟》表现长征途中当地群众支持红军的故事。",
+      "references": [
+        {
+          "title": "央视网 · 长征影像馆",
+          "url": "https://dianshiju.cctv.com/special/czyxg/yxz/"
+        }
+      ],
+      "followUp": "2026-finals-film-support-4"
+    },
+    {
+      "id": "2026-finals-film-clips-5",
+      "source": "film-clips",
+      "number": 5,
+      "type": "fill",
+      "prompt": "猜电影。它把1934年12月红军在湖南一地调整行军方向、随后转兵贵州的故事题写在片名里。",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "通道转兵"
+          ]
+        }
+      ],
+      "analysis": "《通道转兵》的地名为湖南通道，可结合黎平会议辨析此后战略决定。",
+      "references": [
+        {
+          "title": "央视网 · 长征影像馆",
+          "url": "https://dianshiju.cctv.com/special/czyxg/yxz/"
+        },
+        {
+          "title": "中共贵州省委党史研究室 · 中央红军长征在贵州",
+          "url": "https://www.dswxyjy.org.cn/n1/2026/0722/c244516-40765893.html"
+        }
+      ],
+      "followUp": "2026-finals-film-support-5"
+    },
+    {
+      "id": "2026-finals-film-clips-6",
+      "source": "film-clips",
+      "number": 6,
+      "type": "fill",
+      "prompt": "猜电视剧。央视节目页把遵义会议前后和红军机动作战作为重要背景，剧名指向这段历史的关键变化。",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "伟大的转折"
+          ]
+        }
+      ],
+      "analysis": "《伟大的转折》为央视播出的长征题材电视剧。题干中的“转折”可联系遵义会议的历史地位。",
+      "references": [
+        {
+          "title": "央视网 · 电视剧《伟大的转折》",
+          "url": "https://tv.cctv.com/2019/08/26/VIDAUExKX9WF83L6h91dd6dH190826.shtml"
+        }
+      ],
+      "followUp": "2026-finals-film-support-6"
+    },
+    {
+      "id": "2026-finals-film-clips-7",
+      "source": "film-clips",
+      "number": 7,
+      "type": "fill",
+      "prompt": "猜电影。该片于2026年在贵阳举行首映，以四渡赤水为核心，剧名只有两个字。",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "四渡"
+          ]
+        }
+      ],
+      "analysis": "2026年的《四渡》与央视影像馆列出的《四渡赤水》可按片名、年份和版本区分。",
+      "references": [
+        {
+          "title": "央视网 · 电影《四渡》贵阳首映",
+          "url": "https://local.cctv.com/2026/06/09/ARTIJX0HYR47BVwwkUZwBG5o260609.shtml"
+        },
+        {
+          "title": "央视网 · 长征影像馆",
+          "url": "https://dianshiju.cctv.com/special/czyxg/yxz/"
+        }
+      ],
+      "followUp": "2026-finals-film-support-7"
+    },
+    {
+      "id": "2026-finals-film-clips-8",
+      "source": "film-clips",
+      "number": 8,
+      "type": "fill",
+      "prompt": "猜电影。少年潘冬子是故事主人公，影片中有《映山红》和《红星照我去战斗》。",
+      "fields": [
+        {
+          "label": "作品名称",
+          "accepted": [
+            "闪闪的红星"
+          ]
+        }
+      ],
+      "analysis": "潘冬子和电影歌曲都是《闪闪的红星》的识别线索。",
+      "references": [
+        {
+          "title": "央视网 · 《闪闪的红星》影视歌曲回顾",
+          "url": "https://tv.cctv.com/2010/12/08/VIDE1355589632355707.shtml"
+        },
+        {
+          "title": "央视网 · 民族歌剧《映山红》与电影《闪闪的红星》",
+          "url": "https://news.cctv.com/2024/02/07/ARTIqHqTp0GOVQpUa1qIDnmy240207.shtml"
+        },
+        {
+          "title": "央视网 · 《红星照我去战斗》",
+          "url": "https://tv.cctv.com/2025/03/31/VIDEgjQI92MPlXi3pjoyPZiw250331.shtml"
+        }
+      ],
+      "followUp": "2026-finals-film-support-8"
+    },
+    {
+      "id": "2026-finals-women-1",
+      "source": "women",
+      "number": 1,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她长期开展革命活动，1930年在长沙被杀害，毛泽东《蝶恋花·答李淑一》中的“杨”指向她。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "杨开慧"
+          ]
+        }
+      ],
+      "analysis": "杨开慧是早期中国共产党党员，1930年在长沙牺牲。",
+      "references": [
+        {
+          "title": "共产党员网 · 新中国英雄模范人物：杨开慧",
+          "url": "https://www.12371.cn/2013/08/05/ARTI1375684664812613.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-2",
+      "source": "women",
+      "number": 2,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她参加过井冈山革命斗争和红军长征，是井冈山早期的女党员之一。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "贺子珍"
+          ]
+        }
+      ],
+      "analysis": "贺子珍参加井冈山革命斗争，随中央红军长征。",
+      "references": [
+        {
+          "title": "共产党员网 · 贺子珍的经历",
+          "url": "https://www.12371.cn/2022/04/20/ARTI1650438417395631.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-3",
+      "source": "women",
+      "number": 3,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她在天津参加五四运动，参与觉悟社活动，后来担任第六届全国政协主席。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "邓颖超"
+          ]
+        }
+      ],
+      "analysis": "邓颖超的主要经历包括五四运动、妇女工作和全国政协工作。",
+      "references": [
+        {
+          "title": "全国政协 · 邓颖超生平",
+          "url": "https://www.cppcc.gov.cn/2011/09/26/ARTI1317001118734109.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-4",
+      "source": "women",
+      "number": 4,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她孙中山的夫人，曾在抗战期间组织保卫中国同盟。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "宋庆龄"
+          ]
+        }
+      ],
+      "analysis": "宋庆龄1938年在香港发起组织保卫中国同盟，争取对中国抗战的国际援助。",
+      "references": [
+        {
+          "title": "重庆市档案馆 · 宋庆龄抗战陪都行",
+          "url": "https://jda.cq.gov.cn/web/article/web/content_1462819547463036928.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-5",
+      "source": "women",
+      "number": 5,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她与廖仲恺共同参加革命，是中国同盟会早期女会员，曾任全国人大常委会副委员长。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "何香凝"
+          ]
+        }
+      ],
+      "analysis": "何香凝长期从事革命、妇女和统一战线工作。她与宋庆龄在诸多历史阶段共事。",
+      "references": [
+        {
+          "title": "人民网 · 何香凝：革命者美术",
+          "url": "https://culture.people.com.cn/n1/2018/0719/c1013-30156235.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-6",
+      "source": "women",
+      "number": 6,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她号竞雄，自号鉴湖女侠，是清末革命志士，在绍兴就义。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "秋瑾"
+          ]
+        }
+      ],
+      "analysis": "秋瑾参与反清革命、兴办女学和推动妇女解放，1907年牺牲于绍兴。",
+      "references": [
+        {
+          "title": "绍兴红色文化资料 · 秋瑾",
+          "url": "https://www.chinamartyrs.gov.cn/x_xwzx/zhzx/202404/t20240406_410112.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-7",
+      "source": "women",
+      "number": 7,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她推动男女同工同酬，曾连续当选第一届至第十三届全国人大代表。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "申纪兰"
+          ]
+        }
+      ],
+      "analysis": "申纪兰来自山西西沟村，积极争取农村男女同工同酬，获授共和国勋章。",
+      "references": [
+        {
+          "title": "新华社 · 申纪兰同志生平",
+          "url": "https://cpc.people.com.cn/n1/2020/0629/c87393-31762623.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-8",
+      "source": "women",
+      "number": 8,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她以从传统医药文献获得启发、发现抗疟成分青蒿素而闻名。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "屠呦呦"
+          ]
+        }
+      ],
+      "analysis": "屠呦呦获2015年诺贝尔生理学或医学奖，并获授共和国勋章。",
+      "references": [
+        {
+          "title": "诺贝尔奖官网 · Youyou Tu",
+          "url": "https://www.nobelprize.org/prizes/medicine/2015/tu/facts/"
+        },
+        {
+          "title": "新华社 · 国家勋章和国家荣誉称号获得者名单",
+          "url": "https://www.12371.gov.cn/h5/article/1438313887552110592/h5/content_1438313887552110592.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-9",
+      "source": "women",
+      "number": 9,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她长期在敦煌从事石窟考古与保护，推动数字敦煌建设。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "樊锦诗"
+          ]
+        }
+      ],
+      "analysis": "樊锦诗曾任敦煌研究院院长，获授“文物保护杰出贡献者”国家荣誉称号。",
+      "references": [
+        {
+          "title": "敦煌研究院 · 樊锦诗",
+          "url": "https://www.dha.ac.cn/info/1480/4447.htm"
+        },
+        {
+          "title": "新华社 · 国家勋章和国家荣誉称号获得者名单",
+          "url": "https://www.12371.gov.cn/h5/article/1438313887552110592/h5/content_1438313887552110592.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-10",
+      "source": "women",
+      "number": 10,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她被称为“草原母亲”，在内蒙古照料由南方送到草原的28名儿童。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "都贵玛"
+          ]
+        }
+      ],
+      "analysis": "都贵玛长期照料儿童，获授“人民楷模”国家荣誉称号。",
+      "references": [
+        {
+          "title": "新华社 · 都贵玛和她照料的28名儿童",
+          "url": "https://www.news.cn/2021-11/12/c_1128056219.htm"
+        },
+        {
+          "title": "新华社 · 国家勋章和国家荣誉称号获得者名单",
+          "url": "https://www.12371.gov.cn/h5/article/1438313887552110592/h5/content_1438313887552110592.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-11",
+      "source": "women",
+      "number": 11,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她到广西百色市乐业县新化镇百坭村担任驻村第一书记，在返村途中遭遇山洪牺牲。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "黄文秀"
+          ]
+        }
+      ],
+      "analysis": "黄文秀在脱贫攻坚一线工作，获授“七一勋章”。",
+      "references": [
+        {
+          "title": "中共中央 · 关于授予“七一勋章”的决定",
+          "url": "https://www.mod.gov.cn/gfbw/qwfb/4888385.html"
+        },
+        {
+          "title": "中央纪委国家监委网站 · 黄文秀",
+          "url": "https://www.ccdi.gov.cn/yaowenn/202106/t20210622_143977.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-12",
+      "source": "women",
+      "number": 12,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她创办丽江华坪女子高级中学，长期帮助山区女孩继续求学。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "张桂梅"
+          ]
+        }
+      ],
+      "analysis": "张桂梅扎根云南山区教育，获授“七一勋章”。",
+      "references": [
+        {
+          "title": "中共中央 · 关于授予“七一勋章”的决定",
+          "url": "https://www.mod.gov.cn/gfbw/qwfb/4888385.html"
+        },
+        {
+          "title": "教育部 · “七一勋章”获得者张桂梅",
+          "url": "https://hudong.moe.gov.cn/jyb_xwfb/s5147/202106/t20210630_541227.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-13",
+      "source": "women",
+      "number": 13,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她参与创建中国共产党早期妇女工作体系，曾领导女工运动，1928年在武汉牺牲。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "向警予"
+          ]
+        }
+      ],
+      "analysis": "向警予是中国共产党早期妇女运动领导人。",
+      "references": [
+        {
+          "title": "共产党员网 · 为新中国成立做出突出贡献的英雄模范人物",
+          "url": "https://xuexi.12371.cn/special/ymjng/liebiao/index.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-14",
+      "source": "women",
+      "number": 14,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她投身东北抗日斗争，以留下给儿子的绝笔信和宁死不屈的事迹闻名。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "赵一曼"
+          ]
+        }
+      ],
+      "analysis": "赵一曼1936年英勇就义，遗书中的孩子是陈掖贤，乳名宁儿。",
+      "references": [
+        {
+          "title": "共产党员网 · 为新中国成立做出突出贡献的英雄模范人物",
+          "url": "https://xuexi.12371.cn/special/ymjng/liebiao/index.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-15",
+      "source": "women",
+      "number": 15,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她在山西文水县云周西村从事革命工作，面对铡刀英勇就义。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "刘胡兰"
+          ]
+        }
+      ],
+      "analysis": "刘胡兰1947年牺牲。毛泽东题词概括她短暂而英勇的一生。",
+      "references": [
+        {
+          "title": "共产党员网 · 为新中国成立做出突出贡献的英雄模范人物",
+          "url": "https://xuexi.12371.cn/special/ymjng/liebiao/index.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-16",
+      "source": "women",
+      "number": 16,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她从青岛纺织女工成长为劳动模范，以推广细纱操作方法闻名。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "郝建秀"
+          ]
+        }
+      ],
+      "analysis": "郝建秀总结出一套优质高效的细纱工作法。",
+      "references": [
+        {
+          "title": "共产党员网 · 全国劳模郝建秀",
+          "url": "https://www.12371.cn/2021/07/13/VIDE1626143764577653.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-17",
+      "source": "women",
+      "number": 17,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她长期在陕西咸阳从事纺织工作，后成为中华人民共和国第一位女副总理。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "吴桂贤"
+          ]
+        }
+      ],
+      "analysis": "吴桂贤从纺织一线成长为劳动模范，1975年任国务院副总理。",
+      "references": [
+        {
+          "title": "中国共产党新闻网 · 吴桂贤",
+          "url": "https://cpc.people.com.cn/daohang/n/2013/0226/c357263-20607130.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-18",
+      "source": "women",
+      "number": 18,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她与山西昔阳县大寨村有关，在当地农业劳动和集体生产中有代表性。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "郭凤莲"
+          ]
+        }
+      ],
+      "analysis": "郭凤莲曾任大寨村党支部书记。",
+      "references": [
+        {
+          "title": "人民网 · 大寨精神与中国梦",
+          "url": "https://dangjian.people.com.cn/n/2013/0930/c117092-23086963.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-19",
+      "source": "women",
+      "number": 19,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她常被称为新中国第一位女拖拉机手，参加北大荒农业机械化建设。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "梁军"
+          ]
+        }
+      ],
+      "analysis": "梁军是农业机械化建设中的女性劳动模范。",
+      "references": [
+        {
+          "title": "共产党员网 · 新中国第一位女拖拉机手梁军",
+          "url": "https://www.12371.cn/2021/07/05/VIDE1625442602113959.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-women-20",
+      "source": "women",
+      "number": 20,
+      "type": "fill",
+      "prompt": "根据主要经历写出人物姓名：她曾在歌剧《白毛女》中饰演喜儿，也因演唱《我的祖国》广为人知。",
+      "fields": [
+        {
+          "label": "人物姓名",
+          "accepted": [
+            "郭兰英"
+          ]
+        }
+      ],
+      "analysis": "郭兰英获授“人民艺术家”国家荣誉称号。",
+      "references": [
+        {
+          "title": "文化和旅游部 · 歌剧《白毛女》复排报道",
+          "url": "https://www.mct.gov.cn/whzx/qgwhxxlb/gd/201512/t20151201_790331.htm"
+        },
+        {
+          "title": "新华社 · 国家勋章和国家荣誉称号获得者名单",
+          "url": "https://www.12371.gov.cn/h5/article/1438313887552110592/h5/content_1438313887552110592.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-1",
+      "source": "articles",
+      "number": 1,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：1947年十二月会议的报告，分析全国形势，提出新民主主义的三大经济纲领，并总结人民解放军的十大军事原则。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "目前形势和我们的任务"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《目前形势和我们的任务》。",
+      "references": [
+        {
+          "title": "毛泽东 · 《目前形势和我们的任务》",
+          "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19471225.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-2",
+      "source": "articles",
+      "number": 2,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：为纪念中国共产党成立二十八周年而写，阐述人民民主专政的国家政权性质和工农联盟的基础地位。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "论人民民主专政"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《论人民民主专政》。",
+      "references": [
+        {
+          "title": "毛泽东 · 《论人民民主专政》",
+          "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490630.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-3",
+      "source": "articles",
+      "number": 3,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：1949年初评论战争责任人提出的求和主张，分析把和谈用作拖延手段的政治意图。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "评战犯求和"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《评战犯求和》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-4",
+      "source": "articles",
+      "number": 4,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：1949年新华社新年献词，提出争取革命在全国胜利，揭示借求和保存旧势力的企图。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "将革命进行到底"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《将革命进行到底》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-5",
+      "source": "articles",
+      "number": 5,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：针对美国关于对华关系的白皮书及艾奇逊的信进行评论，分析中国民主个人主义者对美国政策的幻想并提出斗争主张。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "丢掉幻想，准备斗争"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《丢掉幻想，准备斗争》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-6",
+      "source": "articles",
+      "number": 6,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：以美国驻华大使离任为切口，评论美国对华政策和中国革命的胜利。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "别了，司徒雷登"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《别了，司徒雷登》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-7",
+      "source": "articles",
+      "number": 7,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：瓦窑堡会议后所作报告，论述建立抗日民族统一战线的必要性和策略。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "论反对日本帝国主义的策略"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《论反对日本帝国主义的策略》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-8",
+      "source": "articles",
+      "number": 8,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：写于1936年，从中国革命战争的特点出发，总结土地革命战争经验，讨论战略防御等问题。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "中国革命战争的战略问题"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《中国革命战争的战略问题》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-9",
+      "source": "articles",
+      "number": 9,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：专门分析抗日游击战争的地位，讨论建立根据地、与正规战争配合及向运动战发展等问题。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "抗日游击战争的战略问题"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《抗日游击战争的战略问题》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-10",
+      "source": "articles",
+      "number": 10,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：七七事变后分析抵抗与妥协两种方针、不同抗战办法及相应前途。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "反对日本进攻的方针、办法和前途"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《反对日本进攻的方针、办法和前途》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-11",
+      "source": "articles",
+      "number": 11,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：1937年5月在中国共产党全国代表会议上的报告，讨论争取抗战的方针及党在统一战线中的任务。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "中国共产党在抗日时期的任务"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《中国共产党在抗日时期的任务》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-12",
+      "source": "articles",
+      "number": 12,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：反驳亡国论和速胜论，将抗日战争的进程概括为战略防御、相持与反攻三个阶段。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "论持久战"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《论持久战》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-13",
+      "source": "articles",
+      "number": 13,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：围绕矛盾的普遍性和特殊性，讨论主要矛盾、矛盾主要方面以及对立面的关系。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "矛盾论"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《矛盾论》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-14",
+      "source": "articles",
+      "number": 14,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：讨论认识的来源及其发展，强调从实践到认识、再回到实践的过程。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "实践论"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《实践论》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-15",
+      "source": "articles",
+      "number": 15,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：区分敌我矛盾与人民内部矛盾，并阐释用民主方法处理人民内部矛盾。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "关于正确处理人民内部矛盾的问题"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《关于正确处理人民内部矛盾的问题》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-16",
+      "source": "articles",
+      "number": 16,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：从一位加拿大医生在中国抗战中的奉献出发，阐发国际主义精神和对工作的责任心。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "纪念白求恩"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《纪念白求恩》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-17",
+      "source": "articles",
+      "number": 17,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：在张思德追悼会上发表的讲话，以如何看待牺牲和对待批评来说明服务人民的宗旨。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "为人民服务"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《为人民服务》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-articles-18",
+      "source": "articles",
+      "number": 18,
+      "type": "fill",
+      "prompt": "根据内容写出文章篇名：中共七大的闭幕词，借古代寓言说明团结人民、坚持奋斗的意义。",
+      "fields": [
+        {
+          "label": "文章篇名",
+          "accepted": [
+            "愚公移山"
+          ]
+        }
+      ],
+      "analysis": "这段内容对应《愚公移山》。",
+      "references": [
+        {
+          "title": "中文马克思主义文库 · 毛泽东著作索引",
+          "url": "https://www.marxists.org/chinese/maozedong/index.htm"
+        },
+        {
+          "title": "中央党史和文献研究院 · 党的历次代表大会",
+          "url": "https://www.dswxyjy.org.cn/GB/427167/447138/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-1",
+      "source": "poems",
+      "number": 1,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：橘子洲头、层林尽染，回望携手同游的同学少年。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "沁园春·长沙"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《沁园春·长沙》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-2",
+      "source": "poems",
+      "number": 2,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：山下旗帜旌旗在望，黄洋界上传来炮声。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "西江月·井冈山"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《西江月·井冈山》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-3",
+      "source": "poems",
+      "number": 3,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：战地黄花与重阳，秋色不似春光却胜似春光。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "采桑子·重阳"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《采桑子·重阳》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-4",
+      "source": "poems",
+      "number": 4,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：大雪弥漫，队伍下山，行军途中发问此行去向。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "减字木兰花·广昌路上"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《减字木兰花·广昌路上》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-5",
+      "source": "poems",
+      "number": 5,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：雨后彩虹如在空中舞动，旧时弹痕留在村壁。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "菩萨蛮·大柏地"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《菩萨蛮·大柏地》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-6",
+      "source": "poems",
+      "number": 6,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：早行、青山和山外景致，登高远望南粤。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "清平乐·会昌"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《清平乐·会昌》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-7",
+      "source": "poems",
+      "number": 7,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：三首都以“山”起句，写快马、奔腾与擎天。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "十六字令三首"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《十六字令三首》。",
+      "references": [
+        {
+          "title": "人民网党史频道 · 从毛泽东诗词感悟长征",
+          "url": "https://dangshi.people.com.cn/n1/2016/0824/c85037-28662162-2.html"
+        },
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-8",
+      "source": "poems",
+      "number": 8,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：西风、霜晨月、马蹄声和雄关，下片写到如海的苍山。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "忆秦娥·娄山关"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《忆秦娥·娄山关》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "人民网党史频道 · 从毛泽东诗词感悟长征",
+          "url": "https://dangshi.people.com.cn/n1/2016/0824/c85037-28662162-2.html"
+        },
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-9",
+      "source": "poems",
+      "number": 9,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：五岭与乌蒙、金沙江与大渡河、岷山雪构成行军画面。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "七律·长征"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《七律·长征》。",
+      "references": [
+        {
+          "title": "人民网党史频道 · 从毛泽东诗词感悟长征",
+          "url": "https://dangshi.people.com.cn/n1/2016/0824/c85037-28662162-2.html"
+        },
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-10",
+      "source": "poems",
+      "number": 10,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：把高大的昆仑和飞舞的玉龙联系起来，设想裁山赠与世界。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "念奴娇·昆仑"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《念奴娇·昆仑》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-11",
+      "source": "poems",
+      "number": 11,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：南飞雁、上山高峰、长城与西风中的红旗。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "清平乐·六盘山"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《清平乐·六盘山》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "人民网党史频道 · 从毛泽东诗词感悟长征",
+          "url": "https://dangshi.people.com.cn/n1/2016/0824/c85037-28662162-2.html"
+        },
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-12",
+      "source": "poems",
+      "number": 12,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：山高路远的行军环境，赞扬能横刀立马的彭大将军。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "六言诗·给彭德怀同志",
+            "给彭德怀同志",
+            "六言诗给彭德怀同志"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《六言诗·给彭德怀同志》。",
+      "references": [
+        {
+          "title": "中国共产党新闻网 · 《六言诗·给彭德怀同志》品读",
+          "url": "https://cpc.people.com.cn/n1/2026/1026/c443712-40821583.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-13",
+      "source": "poems",
+      "number": 13,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：北国冰雪、长城与大河，以回顾历代人物转入对今朝的赞颂。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "沁园春·雪"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《沁园春·雪》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-14",
+      "source": "poems",
+      "number": 14,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：钟山风雨和百万雄师过大江，写到南京发生的历史转折。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "七律·人民解放军占领南京"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《七律·人民解放军占领南京》。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-15",
+      "source": "poems",
+      "number": 15,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：秦皇岛外的白浪、渔船和曹操当年观沧海的联想。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "浪淘沙·北戴河"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《浪淘沙·北戴河》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-16",
+      "source": "poems",
+      "number": 16,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：横渡长江，展望飞架南北的桥和高峡平湖。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "水调歌头·游泳"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《水调歌头·游泳》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-17",
+      "source": "poems",
+      "number": 17,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：杨、柳二位烈士，吴刚、桂花酒和嫦娥，写给一位旧友。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "蝶恋花·答李淑一"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《蝶恋花·答李淑一》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-18",
+      "source": "poems",
+      "number": 18,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：风雪中梅花俏立，为春天传信，最终在山花丛中微笑。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "卜算子·咏梅"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《卜算子·咏梅》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-19",
+      "source": "poems",
+      "number": 19,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：雪压冬云、梅花满天雪，写严寒中的坚韧。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "七律·冬云"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《七律·冬云》。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-20",
+      "source": "poems",
+      "number": 20,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：借苍蝇与蚂蚁起兴，写天地轮转、光阴紧迫，强调把握当下。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "满江红·和郭沫若同志"
+          ]
+        }
+      ],
+      "analysis": "这是毛泽东的《满江红·和郭沫若同志》。作答时注意词牌与题目的组合。",
+      "references": [
+        {
+          "title": "中华诗库 · 毛泽东诗词选",
+          "url": "https://www.shigeku.com/shiku/gs/maozedong.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-21",
+      "source": "poems",
+      "number": 21,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：梅山被围时写下的三首诗，设想死后仍率旧部斗争。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "梅岭三章"
+          ]
+        }
+      ],
+      "analysis": "这是陈毅的《梅岭三章》。",
+      "references": [
+        {
+          "title": "人民网 · 艰难岁月谱就英雄诗篇",
+          "url": "https://dangshi.people.com.cn/n1/2021/0503/c436975-32094254.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-22",
+      "source": "poems",
+      "number": 22,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：以组词记录南方三年游击战争中的隐蔽生活、物资困境与斗争经验。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "赣南游击词"
+          ]
+        }
+      ],
+      "analysis": "这是陈毅的《赣南游击词》。",
+      "references": [
+        {
+          "title": "人民网 · 艰难岁月谱就英雄诗篇",
+          "url": "https://dangshi.people.com.cn/n1/2021/0503/c436975-32094254.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-23",
+      "source": "poems",
+      "number": 23,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：大雪重压之下，松树仍然挺拔、耐寒。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "青松"
+          ]
+        }
+      ],
+      "analysis": "这是陈毅的《青松》。",
+      "references": [
+        {
+          "title": "中国共产党新闻网 · 陈毅诗词中的青松风骨",
+          "url": "https://cpc.people.com.cn/n1/2024/0914/c443712-40320191.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-24",
+      "source": "poems",
+      "number": 24,
+      "type": "fill",
+      "prompt": "按意象回忆篇名：深秋重霜，山上红叶颜色更浓，诗人托叶言志。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "题西山红叶"
+          ]
+        }
+      ],
+      "analysis": "这是陈毅的《题西山红叶》。",
+      "references": [
+        {
+          "title": "陈毅 · 《题西山红叶》原文及赏析",
+          "url": "https://www.pinshiwen.com/gsdq/chenyi/20200221264859.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-poems-25",
+      "source": "poems",
+      "number": 25,
+      "type": "fill",
+      "prompt": "按意象和背景回忆篇名：陈毅在赣南游击岁月写下这首诗，回顾自己的革命经历，寄怀西去的长征队伍。篇名记下了他的年龄。",
+      "fields": [
+        {
+          "label": "诗词篇名",
+          "accepted": [
+            "三十五岁生日寄怀",
+            "35岁生日寄怀"
+          ]
+        }
+      ],
+      "analysis": "此诗题为《三十五岁生日寄怀》。可与同样联系赣南游击岁月的《梅岭三章》《赣南游击词》对照记忆。",
+      "references": [
+        {
+          "title": "陈毅 · 《三十五岁生日寄怀》原文及赏析",
+          "url": "https://www.pinshiwen.com/gsdq/chenyi/20200221264797.html"
+        },
+        {
+          "title": "上海图书馆书法展报道 · 陈毅《三十五岁生日寄怀》",
+          "url": "https://i.ifeng.com/c/88NoZBDxKhT"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-rush-choices-1",
+      "source": "rush-choices",
+      "number": 1,
+      "type": "single",
+      "prompt": "地点线索：这里位于南京，园区以纪念在当地牺牲的革命先烈为主题。是哪一处？",
+      "options": [
+        "渡江胜利纪念馆",
+        "雨花台烈士陵园",
+        "梅园新村纪念馆",
+        "中山陵"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "雨花台烈士陵园依托雨花台革命遗址建设，纪念在这里及南京其他地区牺牲的革命烈士。",
+      "references": [
+        {
+          "title": "雨花台烈士陵园 · 园区历史与纪念设施",
+          "url": "https://yht.nanjing.gov.cn/rednanjing/hszxmap/202506/t20250611_5583622.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-rush-choices-2",
+      "source": "rush-choices",
+      "number": 2,
+      "type": "single",
+      "prompt": "战役线索：1937年9月，八路军第115师伏击日军。这场战斗通常称为什么？",
+      "options": [
+        "百团大战",
+        "台儿庄战役",
+        "平型关战斗",
+        "孟良崮战役"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "1937年9月25日，八路军第115师在平型关一带伏击日军。",
+      "references": [
+        {
+          "title": "中国军网 · 平型关战斗",
+          "url": "https://www.81.mil.cn/2018byzt/2018-07/31/content_9238266.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-rush-choices-3",
+      "source": "rush-choices",
+      "number": 3,
+      "type": "single",
+      "prompt": "文艺作品线索：人物有喜儿、杨白劳和黄世仁，经典版本是一部民族歌剧。作品是哪部？",
+      "options": [
+        "《刘胡兰》",
+        "《洪湖赤卫队》",
+        "《小二黑结婚》",
+        "《白毛女》"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "喜儿、杨白劳和黄世仁是歌剧《白毛女》中的人物。",
+      "references": [
+        {
+          "title": "中国歌剧舞剧院 · 歌剧《白毛女》",
+          "url": "https://www.cnoddt.cn/zggjwjy/ycxx/201603/db9016a2ff1f43d99f09364f70858c91.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-rush-choices-4",
+      "source": "rush-choices",
+      "number": 4,
+      "type": "single",
+      "prompt": "会议线索：1927年在武汉汉口召开，确定了土地革命和武装反抗国民党反动派的总方针。是哪次会议？",
+      "options": [
+        "八七会议",
+        "中共五大",
+        "中共六大",
+        "古田会议"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "八七会议于1927年8月7日在汉口召开，确定土地革命和武装反抗国民党反动派的总方针。",
+      "references": [
+        {
+          "title": "武汉市硚口区人民政府 · 八七会议会址与历史",
+          "url": "https://www.qiaokou.gov.cn/qkxw/bmdt/202008/t20200806_1416330.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-support-1",
+      "source": "film-support",
+      "number": 1,
+      "type": "single",
+      "prompt": "经典电影《万水千山》于哪一年出品？",
+      "options": [
+        "1949年",
+        "1959年",
+        "1965年",
+        "1983年"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "1959年出品的《万水千山》是新中国早期长征题材故事片。",
+      "references": [
+        {
+          "title": "新华社 · 《万水千山》（1959）",
+          "url": "https://www.xinhuanet.com/politics/2016-08/20/c_129243339.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-support-2",
+      "source": "film-support",
+      "number": 2,
+      "type": "single",
+      "prompt": "1983年电影《四渡赤水》的情节从哪次会议之后展开？",
+      "options": [
+        "黎平会议",
+        "猴场会议",
+        "遵义会议",
+        "会宁会师"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "电影讲述遵义会议后，中央红军通过机动作战摆脱围堵的经过。",
+      "references": [
+        {
+          "title": "1905电影网 · 电影《四渡赤水》",
+          "url": "https://www.1905.com/mdb/film/61026/info/"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-support-3",
+      "source": "film-support",
+      "number": 3,
+      "type": "single",
+      "prompt": "在电影《大渡河》取材的历史中，安顺场强渡之后红军夺取了哪座桥？",
+      "options": [
+        "泸定桥",
+        "赵州桥",
+        "洛阳桥",
+        "卢沟桥"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "安顺场强渡与飞夺泸定桥是中央红军突破大渡河防线的两个相关事件。",
+      "references": [
+        {
+          "title": "湖北省文联 · 《长征组歌》曲目与歌词",
+          "url": "https://www.hbwy.org.cn/c/2021/04/08/45932.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-support-4",
+      "source": "film-support",
+      "number": 4,
+      "type": "single",
+      "prompt": "电影《彝海结盟》取材的结盟故事发生在哪个地方？",
+      "options": [
+        "贵州遵义",
+        "湖南通道",
+        "江西于都",
+        "四川冕宁"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "彝海位于四川凉山冕宁，刘伯承与小叶丹结盟的史事发生在这里。",
+      "references": [
+        {
+          "title": "国防部 · 彝海结盟",
+          "url": "https://www.mod.gov.cn/gfbw/gfjy_index/zyhd/4846755.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-support-5",
+      "source": "film-support",
+      "number": 5,
+      "type": "single",
+      "prompt": "电影《通道转兵》所写的行军转向之后，哪次会议以中央政治局决定的形式明确了战略转兵？",
+      "options": [
+        "遵义会议",
+        "黎平会议",
+        "苟坝会议",
+        "两河口会议"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "1934年12月，通道转兵后红军进抵黎平。黎平会议通过关于战略方针的决定，正式明确向贵州转兵。",
+      "references": [
+        {
+          "title": "中共贵州省委党史研究室 · 中央红军长征在贵州",
+          "url": "https://www.dswxyjy.org.cn/n1/2026/0722/c244516-40765893.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-support-6",
+      "source": "film-support",
+      "number": 6,
+      "type": "single",
+      "prompt": "电视剧《伟大的转折》中，毛泽东由哪位演员饰演？",
+      "options": [
+        "王霙",
+        "唐国强",
+        "侯京健",
+        "古月"
+      ],
+      "answer": [
+        2
+      ],
+      "analysis": "侯京健在电视剧《伟大的转折》中饰演毛泽东。",
+      "references": [
+        {
+          "title": "南华大学 · 《伟大的转折》剧组活动",
+          "url": "https://xcb.usc.edu.cn/info/1999/4883.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-support-7",
+      "source": "film-support",
+      "number": 7,
+      "type": "single",
+      "prompt": "2026年电影《四渡》在贵州的首映活动在哪座城市举行？",
+      "options": [
+        "遵义",
+        "贵阳",
+        "铜仁",
+        "毕节"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "央视报道记录了《四渡》在贵阳举行的首映。注意把首映地与故事所涉战役地点区分。",
+      "references": [
+        {
+          "title": "央视网 · 电影《四渡》贵阳首映",
+          "url": "https://local.cctv.com/2026/06/09/ARTIJX0HYR47BVwwkUZwBG5o260609.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-support-8",
+      "source": "film-support",
+      "number": 8,
+      "type": "single",
+      "prompt": "电影《闪闪的红星》中，与潘冬子斗智斗勇的反派人物是谁？",
+      "options": [
+        "黄世仁",
+        "南霸天",
+        "座山雕",
+        "胡汉三"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "胡汉三是《闪闪的红星》中的反派人物。黄世仁、南霸天和座山雕分别来自其他作品。",
+      "references": [
+        {
+          "title": "央视网 · 电影《闪闪的红星》",
+          "url": "https://news.cctv.com/special/C18970/20070720/106560.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-support-9",
+      "source": "film-support",
+      "number": 9,
+      "type": "single",
+      "prompt": "广电总局介绍《伟大的长征》时单列了四路长征。除红一、红二、红四方面军以外，第四路是哪支部队？",
+      "options": [
+        "红二十五军",
+        "红五军团",
+        "红九军团",
+        "新四军"
+      ],
+      "answer": [
+        0
+      ],
+      "analysis": "广电总局的开播介绍列出四条线索，即红一、红二、红四方面军和红二十五军的长征行程。",
+      "references": [
+        {
+          "title": "国家广播电视总局 · 《伟大的长征》开播",
+          "url": "https://www.nrta.gov.cn/art/2026/10/5/art_114_74173.html"
+        },
+        {
+          "title": "国家广播电视总局 · 2026年10月电视剧播出情况",
+          "url": "https://www.nrta.gov.cn/col/col114/art/2026/art_b4c75c8fc4bd4022b5b85942f4e82e08.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-support-10",
+      "source": "film-support",
+      "number": 10,
+      "type": "single",
+      "prompt": "电视剧《征途》开篇所涉懋功会师，主要是哪两支红军部队的会合？",
+      "options": [
+        "红二、红四方面军",
+        "红一、红四方面军",
+        "红一、红二方面军",
+        "红二方面军、红二十五军"
+      ],
+      "answer": [
+        1
+      ],
+      "analysis": "懋功会师是中央红军（红一方面军）与红四方面军的会合，发生于1935年6月。",
+      "references": [
+        {
+          "title": "国家广播电视总局 · 《征途》首播",
+          "url": "https://www.nrta.gov.cn/art/2026/9/24/art_114_74120.html"
+        },
+        {
+          "title": "新华网 · 《征途》开播与叙事背景",
+          "url": "https://www.xinhuanet.com/ent/20260930/003a03e22ce947f3aab19b2ad0ea45c7/c.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-finals-film-support-11",
+      "source": "film-support",
+      "number": 11,
+      "type": "single",
+      "prompt": "按央视节目简介，《浴血荣光》将哪一次长征会议作为叙事终点？",
+      "options": [
+        "黎平会议",
+        "猴场会议",
+        "两河口会议",
+        "遵义会议"
+      ],
+      "answer": [
+        3
+      ],
+      "analysis": "央视简介把该剧主要历史跨度概括为从南昌起义到遵义会议。",
+      "references": [
+        {
+          "title": "央视网 · 电视剧《浴血荣光》节目页",
+          "url": "https://tv.cctv.com/2025/07/15/VIDAj3HiUXkxbDOG7TRLINqV250715.shtml"
+        }
+      ]
+    }
+  ],
+  "practiceSets": [
+    {
+      "round": "required",
+      "guide": "模拟13道选择，每题10分。看到题目后可手动启动10秒计时，模拟讨论、确认答案和亮牌。",
+      "questions": [
+        "2026-finals-marx-1",
+        "2026-finals-current-2",
+        "2026-finals-college-1",
+        "2026-finals-congress-3",
+        "2026-finals-transport-2",
+        "2026-finals-school-1",
+        "2026-finals-current-5",
+        "2026-finals-marx-3",
+        "2026-finals-college-6",
+        "2026-finals-congress-11",
+        "2026-finals-transport-4",
+        "2026-finals-current-4",
+        "2026-finals-school-3"
+      ]
+    },
+    {
+      "round": "clue",
+      "guide": "模拟8题，含4道选择和4道线索填空。现场听到“开始”才按抢答器，取得资格后5秒内口述答案。本站可手动启动5秒计时。",
+      "questions": [
+        "2026-finals-clues-1",
+        "2026-finals-rush-choices-1",
+        "2026-finals-clues-5",
+        "2026-finals-rush-choices-2",
+        "2026-finals-clues-2",
+        "2026-finals-rush-choices-3",
+        "2026-finals-clues-7",
+        "2026-finals-rush-choices-4"
+      ]
+    }
+  ]
+}

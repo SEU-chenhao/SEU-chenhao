@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="交通学院第六届党史国情知识竞赛决赛模拟题库，含必答、线索、长征对抗、红歌、影视及专题练习。">
+  <meta name="theme-color" content="#711c30">
+  <title>党史国情知识竞赛 · 决赛复习</title>
+  <link rel="stylesheet" href="./web/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap top">
+      <div class="brand"><span class="brand-icon" aria-hidden="true"></span>决赛复习</div>
+      <div class="top-actions">
+        <a class="text-button" href="https://seu-chenhao.github.io/SEU-chenhao/">初赛题库</a>
+        <button type="button" class="text-button" id="show-sources">范围与赛制</button>
+      </div>
+    </div>
+  </header>
+  <section class="hero" aria-labelledby="page-title">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="hero-label" id="publisher">东南大学交通学院 · 第六届知识竞赛</p>
+        <h1 id="page-title">党史国情知识竞赛 · 决赛复习</h1>
+        <p class="hero-meta">长征与交通 · 按决赛备赛指引编写</p>
+      </div>
+      <div class="hero-count"><strong id="bank-size"></strong><span>道模拟与加练题</span></div>
+    </div>
+  </section>
+  <p class="wrap main" id="loading" role="status">正在读取题库…</p>
+  <main class="wrap main" id="review" hidden>
+    <nav class="rounds" id="rounds" aria-label="决赛练习环节"></nav>
+    <p class="round-guide" id="round-guide"></p>
+    <div class="controls">
+      <nav class="modes" aria-label="练习范围">
+        <button class="mode" type="button" data-mode="all">全部题目</button>
+        <button class="mode" type="button" data-mode="wrong">错题本 <span id="wrong-count">0</span></button>
+        <button class="mode" type="button" data-mode="saved">收藏 <span id="saved-count">0</span></button>
+      </nav>
+      <div class="top-actions">
+        <button type="button" class="outlined" id="practice" aria-pressed="false" hidden></button>
+        <button type="button" class="outlined" id="order" aria-pressed="false">随机顺序</button>
+      </div>
+    </div>
+    <div class="filters" id="filters" aria-label="筛选题目">
+      <label>专题<select id="topic"></select></label>
+      <label>题型<select id="kind"></select></label>
+    </div>
+    <div class="layout">
+      <section class="panel quiz" id="quiz" aria-label="答题区">
+        <div id="question"></div>
+        <p id="announcement" class="visually-hidden" role="status" aria-live="polite"></p>
+      </section>
+      <aside class="panel sidebar" aria-label="复习进度和答题卡">
+        <div class="side-head">
+          <h2>复习进度</h2><span>全题库</span>
+        </div>
+        <div class="stats">
+          <div><strong id="attempted">0</strong><span>已练习</span></div>
+          <div><strong id="accuracy">—</strong><span>最近正确率</span></div>
+        </div>
+        <progress id="progress" max="100" value="0" aria-label="已练习题数"></progress>
+        <div class="divider"></div>
+        <div class="side-head"><h2>答题卡</h2><span id="deck-size"></span></div>
+        <div class="grid-legend"><span class="legend correct">答对</span><span class="legend wrong">答错</span><span class="legend">未答</span></div>
+        <div class="number-grid" id="number-grid"></div>
+        <div class="grid-footer" id="grid-footer" hidden>
+          <button type="button" class="text-button" id="grid-prev" aria-label="上一组题号">上一组</button>
+          <span id="grid-page"></span>
+          <button type="button" class="text-button" id="grid-next" aria-label="下一组题号">下一组</button>
+        </div>
+      </aside>
+    </div>
+    <footer class="footer">
+      <span id="storage-note">复习记录保存在当前浏览器。</span>
+      <span>题目为决赛模拟练习。</span>
+    </footer>
+  </main>
+  <dialog class="source-dialog" id="sources" aria-labelledby="sources-title">
+    <div class="source-head">
+      <div><h2 id="sources-title">范围与赛制</h2><p>第六届竞赛决赛备赛指引与流程注意事项</p></div>
+      <form method="dialog"><button class="outlined" type="submit">关闭</button></form>
+    </div>
+    <p id="source-summary"></p>
+    <p id="source-note" hidden></p>
+    <ol id="source-list"></ol>
+    <button class="outlined" type="button" id="download-bank">下载题库 JSON</button>
+  </dialog>
+  <noscript>请启用 JavaScript 后使用复习题库。</noscript>
+  <script type="module" src="./web/app.js"></script>
+</body>
+</html>
