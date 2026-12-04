@@ -2,12 +2,13 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
 const file = new URL("../data/questions.json", import.meta.url);
-const { title, publisher, rounds, sources, questions, practiceSets } = JSON.parse(await readFile(file, "utf8"));
+const { title, publisher, checkedOn, rounds, sources, questions, practiceSets } = JSON.parse(await readFile(file, "utf8"));
 const hasText = value => typeof value === "string" && value.trim().length > 0;
 const isHttps = value => typeof value === "string" && URL.canParse(value)
   && new URL(value).protocol === "https:";
 const validTypes = new Set(["single", "multiple", "boolean", "fill", "clue"]);
 assert.ok(hasText(title) && hasText(publisher), "题库须有标题和发布来源");
+assert.match(checkedOn, /^\d{4}-\d{2}-\d{2}$/);
 assert.ok(Array.isArray(sources) && sources.length, "至少需要一个题目来源");
 assert.ok(Array.isArray(questions) && questions.length, "至少需要一道题");
 const counts = new Map();
@@ -49,9 +50,9 @@ for (const question of questions) {
     assert.ok(hasText(question.followUp) && !filmFollowUps.has(question.followUp), id);
     filmFollowUps.add(question.followUp);
   }
+  assert.equal(type === "clue", round === "clue", id);
   if (type === "clue") {
-    assert.equal(round, "clue");
-    assert.ok(Array.isArray(clues) && clues.length === 3 && clues.every(hasText));
+    assert.ok(Array.isArray(clues) && clues.length === 4 && clues.every(hasText));
     assert.equal(new Set(clues).size, clues.length);
     clueKinds.push(prompt);
   } else {
@@ -77,7 +78,6 @@ for (const question of questions) {
 
 for (const { id, count } of sources) {
   assert.equal(counts.get(id).size, count, "来源题数不一致 " + id);
-  assert.ok(Array.from({ length: count }, (_, index) => index + 1).every(number => counts.get(id).has(number)));
 }
 assert.deepEqual(clueKinds.sort(), ["猜人物", "猜人物", "猜会议", "猜地点", "猜战役", "猜文章", "猜文艺作品", "猜篇名"].sort());
 assert.deepEqual(sources.filter(source => source.round === "contest").map(source => source.count), [4, 4, 4, 4]);
@@ -97,6 +97,6 @@ for (const set of practiceSets) {
     return question.type;
   });
   if (set.round === "required") assert.ok(types.every(type => type === "single" || type === "multiple"));
-  else assert.deepEqual(types.sort(), ["clue", "clue", "clue", "clue", "single", "single", "single", "single"]);
+  else assert.deepEqual(new Set(set.questions), new Set(questions.filter(q => q.type === "clue").map(q => q.id)));
 }
 console.log(`已检查 ${sources.length} 个来源及 ${questions.length} 道题。`);

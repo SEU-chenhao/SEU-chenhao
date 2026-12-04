@@ -229,10 +229,12 @@ function makeField(field, index, result) {
 
 function feedbackNode(question, result) {
   const node = make("section", "feedback" + (result.correct ? " correct" : ""));
-  const title = make("h3", "", result.correct ? "回答正确" : "这道题答错了");
+  const title = make("h3", "", result.expired ? "本题作废" : result.correct ? "回答正确" : "这道题答错了");
   title.id = "feedback-title";
   title.tabIndex = -1;
-  node.append(title, make("p", "", "参考答案　" + answerText(question)), make("p", "", question.analysis));
+  node.append(title);
+  if (result.expired) node.append(make("p", "", result.expired));
+  node.append(make("p", "", "参考答案　" + answerText(question)), make("p", "", question.analysis));
   if (question.note) node.append(make("p", "", question.note));
   if (question.references) {
     const list = make("ul");
@@ -284,12 +286,14 @@ function renderEmpty(host) {
 }
 
 function showSummary() {
-  const attempted = deck.filter(id => displayResult(id)).length;
-  const correct = deck.filter(id => displayResult(id)?.correct).length;
+  const answered = deck.map(displayResult).filter(Boolean);
+  const expired = answered.filter(result => result.expired).length;
+  const correct = answered.filter(result => result.correct).length;
   const node = make("div", "empty");
   const heading = make("h2", "", "本组练习小结");
   heading.tabIndex = -1;
-  node.append(heading, make("p", "", "共 " + deck.length + " 题，已练习 " + attempted + " 题，答对 " + correct + " 题。"));
+  const summary = "共 " + deck.length + " 题，已作答 " + (answered.length - expired) + " 题，答对 " + correct + " 题";
+  node.append(heading, make("p", "", summary + (expired ? "，作废 " + expired + " 题。" : "。")));
   const actions = make("div", "question-actions");
   actions.append(
     button("返回题目", "outlined", () => goTo(cursor)),
@@ -310,7 +314,7 @@ function recordAnswer(question, response) {
   $("announcement").textContent = record.correct ? "回答正确" : "回答错误，已收录错题本";
 }
 
-function cluePanel(clues, answered) {
+function cluePanel(clues, answered, onLastClue) {
   const panel = make("div", "clue-box");
   const list = make("ol");
   const showNext = () => {
@@ -318,6 +322,7 @@ function cluePanel(clues, answered) {
     const remaining = clues.length - list.children.length;
     reveal.disabled = remaining === 0;
     reveal.textContent = remaining ? "揭示下一条（剩 " + remaining + " 条）" : "已展示全部线索";
+    if (!remaining) onLastClue?.();
   };
   const reveal = button("揭示下一条", "outlined", showNext);
   list.setAttribute("aria-live", "polite");
@@ -331,25 +336,81 @@ function cluePanel(clues, answered) {
   return panel;
 }
 
+function countDown(deadline, status, onEnd, prefix = "") {
+  clearInterval(rushTimer);
+  const update = () => {
+    const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+    status.textContent = remaining ? prefix + remaining + " 秒" : "时间到";
+    if (!remaining) {
+      clearInterval(rushTimer);
+      onEnd();
+    }
+  };
+  rushTimer = setInterval(update, 100);
+  update();
+}
+
 function timerPanel(seconds, label) {
   const panel = make("div", "timer");
   const status = make("span", "timer-status");
   status.setAttribute("role", "timer");
   const start = button("启动 " + seconds + " 秒" + label + "计时", "outlined", () => {
-    const deadline = Date.now() + seconds * 1000;
     start.disabled = true;
-    status.textContent = seconds + " 秒";
-    rushTimer = setInterval(() => {
-      const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
-      status.textContent = remaining ? remaining + " 秒" : "时间到";
-      if (!remaining) {
-        clearInterval(rushTimer);
-        start.disabled = false;
-        $("announcement").textContent = label + "计时结束";
-      }
-    }, 100);
+    countDown(Date.now() + seconds * 1000, status, () => {
+      start.disabled = false;
+      $("announcement").textContent = label + "计时结束";
+    });
   });
   panel.append(start, status);
+  return panel;
+}
+
+function expireClue(question, message) {
+  roundResults.set(question.id, { response: [], correct: false, expired: message });
+  retryId = null;
+  render();
+  $("feedback-title").focus();
+  $("announcement").textContent = "本题作废，已公布答案";
+}
+
+function clueTimer(question, onClaim) {
+  const panel = make("div", "timer");
+  const status = make("span", "timer-status");
+  status.setAttribute("role", "timer");
+  let finalClueDeadline = Infinity;
+  let answerDeadline = 0;
+  const afterFinalClue = "四条线索读完后 10 秒内未答出。";
+  const claim = button("抢答（5 秒）", "outlined", () => {
+    const deadline = Date.now() + 5000;
+    answerDeadline = Math.min(deadline, finalClueDeadline);
+    claim.disabled = true;
+    onClaim();
+    const message = finalClueDeadline <= deadline ? afterFinalClue : "取得抢答权后 5 秒内未提交答案。";
+    countDown(answerDeadline, status, () => expireClue(question, message), "作答剩余 ");
+  });
+  panel.append(claim, status);
+  return {
+    panel,
+    canAnswer: () => Date.now() < answerDeadline,
+    onLastClue() {
+      finalClueDeadline = Date.now() + 10000;
+      if (!claim.disabled) {
+        countDown(finalClueDeadline, status, () => expireClue(question, afterFinalClue), "等候抢答 ");
+      }
+    },
+  };
+}
+
+function revealOptions(choices) {
+  let visible = 1;
+  for (const choice of choices.slice(visible)) choice.hidden = true;
+  const reveal = button("展示下一选项（剩 " + (choices.length - visible) + " 项）", "outlined", () => {
+    choices[visible++].hidden = false;
+    reveal.disabled = visible === choices.length;
+    reveal.textContent = reveal.disabled ? "已展示全部选项" : "展示下一选项（剩 " + (choices.length - visible) + " 项）";
+  });
+  const panel = make("div", "timer");
+  panel.append(reveal);
   return panel;
 }
 
@@ -376,12 +437,20 @@ function renderQuestion() {
   title.id = "question-title";
   title.tabIndex = -1;
   host.append(meta, title);
-  if (question.clues) host.append(cluePanel(question.clues, Boolean(result)));
+  const timedClue = practice && source.round === "clue" && !result;
+  const form = make("form");
+  const timing = timedClue ? clueTimer(question, () => {
+    form.querySelectorAll("input[name=fill]").forEach(input => { input.disabled = false; });
+    form.querySelector("input[name=fill]").focus();
+  }) : null;
+  if (question.clues) host.append(cluePanel(question.clues, Boolean(result), timing?.onLastClue));
+  if (timing) host.append(timing.panel);
   if (!result) {
     if (source.round === "required" && practice) host.append(timerPanel(10, "作答"));
     if (source.round === "contest") host.append(timerPanel(10, "抢答"));
-    if (source.round === "clue" || source.round === "song" || source.round === "film") {
-      host.append(timerPanel(5, source.id === "film-support" ? "后援团" : "抢答"));
+    if (source.id === "film-support") host.append(timerPanel(10, "后援团"));
+    else if ((!timing && source.round === "clue") || source.round === "song" || source.round === "film") {
+      host.append(timerPanel(5, "抢答"));
     }
   }
   const multiSelect = !result && question.type === "multiple";
@@ -391,14 +460,16 @@ function renderQuestion() {
     host.append(hint);
   }
 
-  const form = make("form");
   const options = make("fieldset", "options");
   options.setAttribute("aria-labelledby", title.id);
   if (multiSelect) options.setAttribute("aria-describedby", "choice-hint");
   if (isWritten(question)) {
     options.append(...question.fields.map((field, index) => makeField(field, index, result)));
+    if (timedClue) options.querySelectorAll("input").forEach(input => { input.disabled = true; });
   } else {
-    options.append(...question.options.map((_, index) => makeOption(question, index, result)));
+    const choices = question.options.map((_, index) => makeOption(question, index, result));
+    if (!result && source.round === "contest") host.append(revealOptions(choices));
+    options.append(...choices);
   }
   form.append(options);
   if (result) form.append(feedbackNode(question, result));
@@ -429,7 +500,7 @@ function renderQuestion() {
     const submit = make("button", "primary", "提交答案");
     submit.type = "submit";
     const selected = () => new FormData(form).getAll("fill");
-    const canSubmit = response => response.length === question.fields.length
+    const canSubmit = response => (!timing || timing.canAnswer()) && response.length === question.fields.length
       && response.every(value => normalize(value));
     submit.disabled = true;
     form.addEventListener("input", () => { submit.disabled = !canSubmit(selected()); });
@@ -468,8 +539,8 @@ function renderSidebar() {
   const numberButtons = deck.slice(begin, begin + pageSize).map((id, index) => {
     const result = practice ? roundResults.get(id) : results.get(id);
     const position = begin + index;
-    const status = !result ? "未答" : result.correct ? "答对" : "答错";
-    const node = button(String(position + 1), !result ? "" : result.correct ? "correct" : "wrong",
+    const status = !result ? "未答" : result.expired ? "作废" : result.correct ? "答对" : "答错";
+    const node = button(String(position + 1), !result || result.expired ? "" : result.correct ? "correct" : "wrong",
       () => goTo(position));
     node.setAttribute("aria-label", "第 " + (position + 1) + " 题，" + status);
     node.setAttribute("aria-current", String(position === cursor));
@@ -547,6 +618,7 @@ for (const round of bank.rounds) {
 $("bank-size").textContent = String(questions.size);
 $("page-title").textContent = bank.title;
 $("publisher").textContent = bank.publisher;
+$("edition").textContent = "长征与交通 · " + bank.checkedOn + " 更新";
 document.title = bank.title;
 $("source-summary").textContent = "收录 " + questions.size + " 道原创模拟与加练题。逐题核对资料见作答后的解析。";
 if (bank.sourceNote) {
